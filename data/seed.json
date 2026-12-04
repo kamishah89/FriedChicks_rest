@@ -1,0 +1,9178 @@
+{
+ "daily_closing": [
+  {
+   "date": "2026-11-01",
+   "computer_sale": 147860.0,
+   "cash_workbook": 84250.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 3550.0,
+   "easy_paisa": 35350.0,
+   "bank": 0.0,
+   "card_swipe": 0.0,
+   "advance_received": 0.0,
+   "credit_receipts": 0.0,
+   "after_closing": 0.0,
+   "after_12": 0.0,
+   "credit_to_customer": 4100.0,
+   "sale_return": 0.0,
+   "discount": 80.0,
+   "other_expense": 9550.0,
+   "paid_to_vendor": 16000.0,
+   "status": "Panding"
+  },
+  {
+   "date": "2026-11-02",
+   "computer_sale": 130034.0,
+   "cash_workbook": 78680.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 2750.0,
+   "easy_paisa": 14819.0,
+   "bank": 0.0,
+   "card_swipe": 0.0,
+   "advance_received": 0.0,
+   "credit_receipts": 0.0,
+   "after_closing": 0.0,
+   "after_12": 0.0,
+   "credit_to_customer": 4720.0,
+   "sale_return": 0.0,
+   "discount": 0.0,
+   "other_expense": 17520.0,
+   "paid_to_vendor": 15000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-03",
+   "computer_sale": 144412.0,
+   "cash_workbook": 69430.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 8990.0,
+   "easy_paisa": 27850.0,
+   "bank": 2650.0,
+   "card_swipe": 4130.0,
+   "advance_received": 0.0,
+   "credit_receipts": 5960.0,
+   "after_closing": 0.0,
+   "after_12": 1800.0,
+   "credit_to_customer": 0.0,
+   "sale_return": 0.0,
+   "discount": 0.0,
+   "other_expense": 24200.0,
+   "paid_to_vendor": 0.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-04",
+   "computer_sale": 145581.0,
+   "cash_workbook": 85720.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 3888.0,
+   "easy_paisa": 27530.0,
+   "bank": 0.0,
+   "card_swipe": 0.0,
+   "advance_received": 0.0,
+   "credit_receipts": 0.0,
+   "after_closing": 0.0,
+   "after_12": 0.0,
+   "credit_to_customer": 550.0,
+   "sale_return": 0.0,
+   "discount": 0.0,
+   "other_expense": 23470.0,
+   "paid_to_vendor": 5000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-05",
+   "computer_sale": 155446.0,
+   "cash_workbook": 76040.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 8090.0,
+   "easy_paisa": 24049.0,
+   "bank": 0.0,
+   "card_swipe": 0.0,
+   "advance_received": 0.0,
+   "credit_receipts": 0.0,
+   "after_closing": 1390.0,
+   "after_12": 9464.0,
+   "credit_to_customer": 41800.0,
+   "sale_return": 0.0,
+   "discount": 0.0,
+   "other_expense": 7360.0,
+   "paid_to_vendor": 5000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-06",
+   "computer_sale": 492541.0,
+   "cash_workbook": 80690.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 5710.0,
+   "easy_paisa": 48690.0,
+   "bank": 290000.0,
+   "card_swipe": 0.0,
+   "advance_received": 50000.0,
+   "credit_receipts": 0.0,
+   "after_closing": 2490.0,
+   "after_12": 9234.0,
+   "credit_to_customer": 0.0,
+   "sale_return": 0.0,
+   "discount": 40.0,
+   "other_expense": 7940.0,
+   "paid_to_vendor": 15000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-07",
+   "computer_sale": 181077.0,
+   "cash_workbook": 130230.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 2700.0,
+   "easy_paisa": 42080.0,
+   "bank": 0.0,
+   "card_swipe": 0.0,
+   "advance_received": 0.0,
+   "credit_receipts": 0.0,
+   "after_closing": 0.0,
+   "after_12": 0.0,
+   "credit_to_customer": 0.0,
+   "sale_return": 1800.0,
+   "discount": 800.0,
+   "other_expense": 3300.0,
+   "paid_to_vendor": 10000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-08",
+   "computer_sale": 179168.0,
+   "cash_workbook": 113550.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 1850.0,
+   "easy_paisa": 46637.0,
+   "bank": 0.0,
+   "card_swipe": 0.0,
+   "advance_received": 1750.0,
+   "credit_receipts": 0.0,
+   "after_closing": 1750.0,
+   "after_12": 0.0,
+   "credit_to_customer": 8150.0,
+   "sale_return": 0.0,
+   "discount": 70.0,
+   "other_expense": 6720.0,
+   "paid_to_vendor": 10000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-09",
+   "computer_sale": 159879.0,
+   "cash_workbook": 78860.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 0.0,
+   "easy_paisa": 59800.0,
+   "bank": 0.0,
+   "card_swipe": 0.0,
+   "advance_received": 1550.0,
+   "credit_receipts": 0.0,
+   "after_closing": 0.0,
+   "after_12": 0.0,
+   "credit_to_customer": 0.0,
+   "sale_return": 0.0,
+   "discount": 0.0,
+   "other_expense": 28010.0,
+   "paid_to_vendor": 0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-10",
+   "computer_sale": 149678.0,
+   "cash_workbook": 64170.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 3900.0,
+   "easy_paisa": 40946.0,
+   "bank": 0.0,
+   "card_swipe": 0.0,
+   "advance_received": 1500.0,
+   "credit_receipts": 0,
+   "after_closing": 0.0,
+   "after_12": 0.0,
+   "credit_to_customer": 19020.0,
+   "sale_return": 0.0,
+   "discount": 100.0,
+   "other_expense": 23340.0,
+   "paid_to_vendor": 5000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-11",
+   "computer_sale": 144675.0,
+   "cash_workbook": 83240.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 2330.0,
+   "easy_paisa": 30777.0,
+   "bank": 0.0,
+   "card_swipe": 0.0,
+   "advance_received": 0.0,
+   "credit_receipts": 0.0,
+   "after_closing": 5600.0,
+   "after_12": 0,
+   "credit_to_customer": 5950.0,
+   "sale_return": 0.0,
+   "discount": 1320.0,
+   "other_expense": 5860.0,
+   "paid_to_vendor": 16700.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-12",
+   "computer_sale": 155666.0,
+   "cash_workbook": 63160.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 2950.0,
+   "easy_paisa": 46180.0,
+   "bank": 305.0,
+   "card_swipe": 0,
+   "advance_received": 2300.0,
+   "credit_receipts": 0.0,
+   "after_closing": 0.0,
+   "after_12": 12266.0,
+   "credit_to_customer": 25450.0,
+   "sale_return": 0,
+   "discount": 1320.0,
+   "other_expense": 12060.0,
+   "paid_to_vendor": 12000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-13",
+   "computer_sale": 125400.0,
+   "cash_workbook": 84410.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 3650.0,
+   "easy_paisa": 33290.0,
+   "bank": 2350.0,
+   "card_swipe": 0,
+   "advance_received": 0,
+   "credit_receipts": 0,
+   "after_closing": 0,
+   "after_12": 0,
+   "credit_to_customer": 1200.0,
+   "sale_return": 500.0,
+   "discount": 150.0,
+   "other_expense": 3150.0,
+   "paid_to_vendor": 5000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-14",
+   "computer_sale": 183672.0,
+   "cash_workbook": 122990.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 1990.0,
+   "easy_paisa": 47150.0,
+   "bank": 0,
+   "card_swipe": 0,
+   "advance_received": 2000.0,
+   "credit_receipts": 0,
+   "after_closing": 0,
+   "after_12": 0,
+   "credit_to_customer": 2600.0,
+   "sale_return": 0,
+   "discount": 300.0,
+   "other_expense": 11190.0,
+   "paid_to_vendor": 3000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-15",
+   "computer_sale": 197529.0,
+   "cash_workbook": 160250.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 3200.0,
+   "easy_paisa": 31750.0,
+   "bank": 0,
+   "card_swipe": 0,
+   "advance_received": 0,
+   "credit_receipts": 0,
+   "after_closing": 0,
+   "after_12": 0,
+   "credit_to_customer": 2250.0,
+   "sale_return": 0,
+   "discount": 100.0,
+   "other_expense": 17500.0,
+   "paid_to_vendor": 3000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-16",
+   "computer_sale": 132021.0,
+   "cash_workbook": 84160.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 5700.0,
+   "easy_paisa": 31865.0,
+   "bank": 0,
+   "card_swipe": 0,
+   "advance_received": 0,
+   "credit_receipts": 0,
+   "after_closing": 0,
+   "after_12": 0,
+   "credit_to_customer": 9490.0,
+   "sale_return": 800.0,
+   "discount": 0,
+   "other_expense": 7600.0,
+   "paid_to_vendor": 0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-17",
+   "computer_sale": 155802.0,
+   "cash_workbook": 90280.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 6137.0,
+   "easy_paisa": 40821.0,
+   "bank": 1760.0,
+   "card_swipe": 0,
+   "advance_received": 0,
+   "credit_receipts": 0,
+   "after_closing": 0,
+   "after_12": 0,
+   "credit_to_customer": 0,
+   "sale_return": 0,
+   "discount": 0,
+   "other_expense": 4830.0,
+   "paid_to_vendor": 20000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-18",
+   "computer_sale": 136289.0,
+   "cash_workbook": 82120.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 2700.0,
+   "easy_paisa": 25190.0,
+   "bank": 6600.0,
+   "card_swipe": 0,
+   "advance_received": 0,
+   "credit_receipts": 0,
+   "after_closing": 1400.0,
+   "after_12": 0,
+   "credit_to_customer": 6390.0,
+   "sale_return": 0,
+   "discount": 50.0,
+   "other_expense": 20640.0,
+   "paid_to_vendor": 5000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-19",
+   "computer_sale": 149524.0,
+   "cash_workbook": 64200.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 6600.0,
+   "easy_paisa": 45307.0,
+   "bank": 0,
+   "card_swipe": 0,
+   "advance_received": 0,
+   "credit_receipts": 0,
+   "after_closing": 0,
+   "after_12": 0,
+   "credit_to_customer": 22490.0,
+   "sale_return": 0,
+   "discount": 1000.0,
+   "other_expense": 19190.0,
+   "paid_to_vendor": 15000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-20",
+   "computer_sale": 170512.0,
+   "cash_workbook": 89100.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 10909.0,
+   "easy_paisa": 39010.0,
+   "bank": 0,
+   "card_swipe": 0,
+   "advance_received": 0,
+   "credit_receipts": 0,
+   "after_closing": 2400.0,
+   "after_12": 0,
+   "credit_to_customer": 20150.0,
+   "sale_return": 300.0,
+   "discount": 1520.0,
+   "other_expense": 16880.0,
+   "paid_to_vendor": 5000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-21",
+   "computer_sale": 175490.0,
+   "cash_workbook": 93340.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 3270.0,
+   "easy_paisa": 68699.0,
+   "bank": 0,
+   "card_swipe": 0,
+   "advance_received": 0,
+   "credit_receipts": 0,
+   "after_closing": 0,
+   "after_12": 0,
+   "credit_to_customer": 0,
+   "sale_return": 0,
+   "discount": 0,
+   "other_expense": 13280.0,
+   "paid_to_vendor": 5000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-22",
+   "computer_sale": 144588.0,
+   "cash_workbook": 95080.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 7850.0,
+   "easy_paisa": 34109.0,
+   "bank": 0,
+   "card_swipe": 0,
+   "advance_received": 0,
+   "credit_receipts": 0,
+   "after_closing": 0,
+   "after_12": 0,
+   "credit_to_customer": 0,
+   "sale_return": 0,
+   "discount": 100.0,
+   "other_expense": 12370.0,
+   "paid_to_vendor": 3000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-23",
+   "computer_sale": 143691.0,
+   "cash_workbook": 94450.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 5240.0,
+   "easy_paisa": 41700.0,
+   "bank": 1410.0,
+   "card_swipe": 0,
+   "advance_received": 0,
+   "credit_receipts": 0,
+   "after_closing": 2220.0,
+   "after_12": 0,
+   "credit_to_customer": 260.0,
+   "sale_return": 0,
+   "discount": 0,
+   "other_expense": 2500.0,
+   "paid_to_vendor": 3000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-24",
+   "computer_sale": 135385.0,
+   "cash_workbook": 90620.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 2480.0,
+   "easy_paisa": 19880.0,
+   "bank": 0,
+   "card_swipe": 0,
+   "advance_received": 0,
+   "credit_receipts": 0,
+   "after_closing": 0,
+   "after_12": 0,
+   "credit_to_customer": 14850.0,
+   "sale_return": 0,
+   "discount": 0,
+   "other_expense": 14030.0,
+   "paid_to_vendor": 5000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-25",
+   "computer_sale": 194613.0,
+   "cash_workbook": 148800.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 1180.0,
+   "easy_paisa": 44078.0,
+   "bank": 850.0,
+   "card_swipe": 0,
+   "advance_received": 0,
+   "credit_receipts": 0,
+   "after_closing": 0,
+   "after_12": 0,
+   "credit_to_customer": 1190.0,
+   "sale_return": 800.0,
+   "discount": 1260.0,
+   "other_expense": 5500.0,
+   "paid_to_vendor": 3000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-26",
+   "computer_sale": 182803.0,
+   "cash_workbook": 84130.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 24827.0,
+   "easy_paisa": 35920.0,
+   "bank": 0,
+   "card_swipe": 0,
+   "advance_received": 0,
+   "credit_receipts": 0,
+   "after_closing": 800.0,
+   "after_12": 0,
+   "credit_to_customer": 20000.0,
+   "sale_return": 670.0,
+   "discount": 0,
+   "other_expense": 24280.0,
+   "paid_to_vendor": 15000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-27",
+   "computer_sale": 124414.0,
+   "cash_workbook": 71070.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 21829.0,
+   "easy_paisa": 12211.0,
+   "bank": 1900.0,
+   "card_swipe": 0,
+   "advance_received": 0,
+   "credit_receipts": 0,
+   "after_closing": 0,
+   "after_12": 0,
+   "credit_to_customer": 3230.0,
+   "sale_return": 0,
+   "discount": 30.0,
+   "other_expense": 21300.0,
+   "paid_to_vendor": 5000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-28",
+   "computer_sale": 217340.0,
+   "cash_workbook": 54000.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 26150.0,
+   "easy_paisa": 28157.0,
+   "bank": 60400.0,
+   "card_swipe": 0,
+   "advance_received": 0,
+   "credit_receipts": 0,
+   "after_closing": 0,
+   "after_12": 0,
+   "credit_to_customer": 4850.0,
+   "sale_return": 0,
+   "discount": 0,
+   "other_expense": 47030.0,
+   "paid_to_vendor": 36000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-29",
+   "computer_sale": 186332.0,
+   "cash_workbook": 83400.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 37490.0,
+   "easy_paisa": 26120.0,
+   "bank": 216.0,
+   "card_swipe": 0,
+   "advance_received": 0,
+   "credit_receipts": 0,
+   "after_closing": 7300.0,
+   "after_12": 0,
+   "credit_to_customer": 7240.0,
+   "sale_return": 0,
+   "discount": 480.0,
+   "other_expense": 27300.0,
+   "paid_to_vendor": 25000.0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-11-30",
+   "computer_sale": 159111.0,
+   "cash_workbook": 69550.0,
+   "float_cash": 30000.0,
+   "jazz_cash": 40580.0,
+   "easy_paisa": 16231.0,
+   "bank": 2020.0,
+   "card_swipe": 1730.0,
+   "advance_received": 0,
+   "credit_receipts": 0,
+   "after_closing": 0,
+   "after_12": 0,
+   "credit_to_customer": 4220.0,
+   "sale_return": 0,
+   "discount": 290.0,
+   "other_expense": 29050.0,
+   "paid_to_vendor": 15000.0,
+   "status": "Closed"
+  }
+ ],
+ "note_counts": [
+  {
+   "date": "2026-11-01",
+   "d10": 210.0,
+   "d50": 121.0,
+   "d100": 56.0,
+   "d500": 9.0,
+   "d1000": 6.0,
+   "d5000": 12.0
+  },
+  {
+   "date": "2026-11-02",
+   "d10": 193.0,
+   "d50": 153.0,
+   "d100": 76.0,
+   "d500": 9.0,
+   "d1000": 27.0,
+   "d5000": 6.0
+  },
+  {
+   "date": "2026-11-03",
+   "d10": 178.0,
+   "d50": 139.0,
+   "d100": 82.0,
+   "d500": 19.0,
+   "d1000": 38.0,
+   "d5000": 1.0
+  },
+  {
+   "date": "2026-11-04",
+   "d10": 217.0,
+   "d50": 217.0,
+   "d100": 47.0,
+   "d500": 14.0,
+   "d1000": 36.0,
+   "d5000": 5.0
+  },
+  {
+   "date": "2026-11-05",
+   "d10": 199.0,
+   "d50": 143.0,
+   "d100": 24.0,
+   "d500": 13.0,
+   "d1000": 48.0,
+   "d5000": 2.0
+  },
+  {
+   "date": "2026-11-06",
+   "d10": 159.0,
+   "d50": 130.0,
+   "d100": 111.0,
+   "d500": 17.0,
+   "d1000": 13.0,
+   "d5000": 8.0
+  },
+  {
+   "date": "2026-11-07",
+   "d10": 178.0,
+   "d50": 89.0,
+   "d100": 130.0,
+   "d500": 26.0,
+   "d1000": 53.0,
+   "d5000": 9.0
+  },
+  {
+   "date": "2026-11-08",
+   "d10": 310.0,
+   "d50": 91.0,
+   "d100": 129.0,
+   "d500": 14.0,
+   "d1000": 41.0,
+   "d5000": 9.0
+  },
+  {
+   "date": "2026-11-09",
+   "d10": 276.0,
+   "d50": 72.0,
+   "d100": 100.0,
+   "d500": 29.0,
+   "d1000": 33.0,
+   "d5000": 3.0
+  },
+  {
+   "date": "2026-11-10",
+   "d10": 262.0,
+   "d50": 163.0,
+   "d100": 94.0,
+   "d500": 6.0,
+   "d1000": 21.0,
+   "d5000": 4.0
+  },
+  {
+   "date": "2026-11-11",
+   "d10": 229.0,
+   "d50": 161.0,
+   "d100": 94.0,
+   "d500": 21.0,
+   "d1000": 28.0,
+   "d5000": 5.0
+  },
+  {
+   "date": "2026-11-12",
+   "d10": 201.0,
+   "d50": 133.0,
+   "d100": 105.0,
+   "d500": 12.0,
+   "d1000": 8.0,
+   "d5000": 6.0
+  },
+  {
+   "date": "2026-11-13",
+   "d10": 156.0,
+   "d50": 117.0,
+   "d100": 65.0,
+   "d500": 23.0,
+   "d1000": 24.0,
+   "d5000": 7.0
+  },
+  {
+   "date": "2026-11-14",
+   "d10": 134.0,
+   "d50": 117.0,
+   "d100": 58.0,
+   "d500": 30.0,
+   "d1000": 45.0,
+   "d5000": 10.0
+  },
+  {
+   "date": "2026-11-15",
+   "d10": 130.0,
+   "d50": 113.0,
+   "d100": 63.0,
+   "d500": 46.0,
+   "d1000": 44.0,
+   "d5000": 16.0
+  },
+  {
+   "date": "2026-11-16",
+   "d10": 111.0,
+   "d50": 107.0,
+   "d100": 57.0,
+   "d500": 34.0,
+   "d1000": 30.0,
+   "d5000": 5.0
+  },
+  {
+   "date": "2026-11-17",
+   "d10": 68.0,
+   "d50": 58.0,
+   "d100": 142.0,
+   "d500": 51.0,
+   "d1000": 27.0,
+   "d5000": 4.0
+  },
+  {
+   "date": "2026-11-18",
+   "d10": 27.0,
+   "d50": 137.0,
+   "d100": 120.0,
+   "d500": 4.0,
+   "d1000": 41.0,
+   "d5000": 4.0
+  },
+  {
+   "date": "2026-11-19",
+   "d10": 410.0,
+   "d50": 106.0,
+   "d100": 93.0,
+   "d500": 25.0,
+   "d1000": 23.0,
+   "d5000": 2.0
+  },
+  {
+   "date": "2026-11-20",
+   "d10": 405.0,
+   "d50": 107.0,
+   "d100": 97.0,
+   "d500": 30.0,
+   "d1000": 45.0,
+   "d5000": 2.0
+  },
+  {
+   "date": "2026-11-21",
+   "d10": 359.0,
+   "d50": 105.0,
+   "d100": 85.0,
+   "d500": 36.0,
+   "d1000": 48.0,
+   "d5000": 2.0
+  },
+  {
+   "date": "2026-11-22",
+   "d10": 418.0,
+   "d50": 130.0,
+   "d100": 114.0,
+   "d500": 42.0,
+   "d1000": 32.0,
+   "d5000": 4.0
+  },
+  {
+   "date": "2026-11-23",
+   "d10": 440.0,
+   "d50": 111.0,
+   "d100": 95.0,
+   "d500": 40.0,
+   "d1000": 25.0,
+   "d5000": 6.0
+  },
+  {
+   "date": "2026-11-24",
+   "d10": 412.0,
+   "d50": 112.0,
+   "d100": 59.0,
+   "d500": 12.0,
+   "d1000": 24.0,
+   "d5000": 9.0
+  },
+  {
+   "date": "2026-11-25",
+   "d10": 360.0,
+   "d50": 120.0,
+   "d100": 17.0,
+   "d500": 63.0,
+   "d1000": 56.0,
+   "d5000": 10.0
+  },
+  {
+   "date": "2026-11-26",
+   "d10": 348.0,
+   "d50": 139.0,
+   "d100": 112.0,
+   "d500": 37.0,
+   "d1000": 39.0,
+   "d5000": 1.0
+  },
+  {
+   "date": "2026-11-27",
+   "d10": 337.0,
+   "d50": 142.0,
+   "d100": 121.0,
+   "d500": 33.0,
+   "d1000": 27.0,
+   "d5000": 1.0
+  },
+  {
+   "date": "2026-11-28",
+   "d10": 50.0,
+   "d50": 120.0,
+   "d100": 110.0,
+   "d500": 27.0,
+   "d1000": 13.0,
+   "d5000": 2.0
+  },
+  {
+   "date": "2026-11-29",
+   "d10": 825.0,
+   "d50": 129.0,
+   "d100": 92.0,
+   "d500": 25.0,
+   "d1000": 37.0,
+   "d5000": 2.0
+  },
+  {
+   "date": "2026-11-30",
+   "d10": 805.0,
+   "d50": 114.0,
+   "d100": 63.0,
+   "d500": 11.0,
+   "d1000": 34.0,
+   "d5000": 2.0
+  }
+ ],
+ "staff": [
+  {
+   "name": "Andaleeb ahmed",
+   "salary": 2000.0
+  },
+  {
+   "name": "M. Ali",
+   "salary": 1650.0
+  },
+  {
+   "name": "Mohsin",
+   "salary": 950.0
+  },
+  {
+   "name": "Qasam",
+   "salary": 700.0
+  },
+  {
+   "name": "Saqib",
+   "salary": 700.0
+  },
+  {
+   "name": "Adeel",
+   "salary": 700.0
+  },
+  {
+   "name": "Waleed",
+   "salary": 700.0
+  },
+  {
+   "name": "Adil",
+   "salary": 600.0
+  },
+  {
+   "name": "Umair",
+   "salary": 600.0
+  },
+  {
+   "name": "Ammar",
+   "salary": 600.0
+  },
+  {
+   "name": "Abdullah",
+   "salary": 600.0
+  },
+  {
+   "name": "Ali Hassan W",
+   "salary": 600.0
+  },
+  {
+   "name": "Asad",
+   "salary": 600.0
+  },
+  {
+   "name": "Allah Yar",
+   "salary": 600.0
+  },
+  {
+   "name": "M. Aslam",
+   "salary": 2750.0
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "salary": 1200.0
+  },
+  {
+   "name": "Zain (BBQ)",
+   "salary": 1000.0
+  },
+  {
+   "name": "M.Awais",
+   "salary": 3430.0
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "salary": 1600.0
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "salary": 680.0
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "salary": 2500.0
+  },
+  {
+   "name": "Hammad",
+   "salary": 850.0
+  },
+  {
+   "name": "Saifullah",
+   "salary": 600.0
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "salary": 1700.0
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "salary": 1000.0
+  },
+  {
+   "name": "Allah Dita",
+   "salary": 700.0
+  },
+  {
+   "name": "Shabh",
+   "salary": 500.0
+  },
+  {
+   "name": "AMAR KITCHN",
+   "salary": 700.0
+  }
+ ],
+ "attendance": [
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Andaleeb ahmed",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-05",
+   "status": "A"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-06",
+   "status": "A"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-07",
+   "status": "A"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-08",
+   "status": "A"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-09",
+   "status": "A"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-10",
+   "status": "A"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-11",
+   "status": "A"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-12",
+   "status": "A"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-13",
+   "status": "A"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-14",
+   "status": "A"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-15",
+   "status": "A"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-16",
+   "status": "A"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-17",
+   "status": "A"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-18",
+   "status": "A"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-19",
+   "status": "A"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-20",
+   "status": "A"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "M. Ali",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-18",
+   "status": "A"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-19",
+   "status": "A"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Mohsin",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-06",
+   "status": "A"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-20",
+   "status": "A"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-21",
+   "status": "A"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-22",
+   "status": "A"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-23",
+   "status": "A"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-24",
+   "status": "A"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-25",
+   "status": "A"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-26",
+   "status": "A"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Qasam",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-01",
+   "status": "A"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-02",
+   "status": "A"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-15",
+   "status": "A"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-16",
+   "status": "A"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-17",
+   "status": "A"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Saqib",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-01",
+   "status": "A"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-12",
+   "status": "A"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-29",
+   "status": "A"
+  },
+  {
+   "name": "Adeel",
+   "date": "2026-11-30",
+   "status": "A"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-09",
+   "status": "A"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-10",
+   "status": "A"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-11",
+   "status": "A"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-12",
+   "status": "A"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-13",
+   "status": "A"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-24",
+   "status": "A"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Waleed",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-07",
+   "status": "A"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-08",
+   "status": "A"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-23",
+   "status": "A"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Adil",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-01",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-07",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-10",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-14",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-15",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-16",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-17",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-18",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-19",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-20",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-21",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-22",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-23",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-24",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-25",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-26",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-27",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-28",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-29",
+   "status": "A"
+  },
+  {
+   "name": "Umair",
+   "date": "2026-11-30",
+   "status": "A"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-05",
+   "status": "A"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-10",
+   "status": "A"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-14",
+   "status": "A"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-19",
+   "status": "A"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-20",
+   "status": "A"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-21",
+   "status": "A"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-22",
+   "status": "A"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-23",
+   "status": "A"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-24",
+   "status": "A"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Ammar",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-08",
+   "status": "A"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-09",
+   "status": "A"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-14",
+   "status": "A"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-21",
+   "status": "A"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-27",
+   "status": "A"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Abdullah",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-08",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-09",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-10",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-11",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-12",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-13",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-14",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-15",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-16",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-17",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-18",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-19",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-20",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-21",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-22",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-23",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-24",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-25",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-26",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-27",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-28",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-29",
+   "status": "A"
+  },
+  {
+   "name": "Ali Hassan W",
+   "date": "2026-11-30",
+   "status": "A"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-08",
+   "status": "A"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-12",
+   "status": "A"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-16",
+   "status": "A"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-19",
+   "status": "A"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-25",
+   "status": "A"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Asad",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Allah Yar",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-06",
+   "status": "A"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-07",
+   "status": "A"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-08",
+   "status": "A"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-09",
+   "status": "A"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-10",
+   "status": "A"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-11",
+   "status": "A"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-12",
+   "status": "A"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-13",
+   "status": "A"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-14",
+   "status": "A"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-15",
+   "status": "A"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-16",
+   "status": "A"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-17",
+   "status": "A"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-18",
+   "status": "A"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-19",
+   "status": "A"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-20",
+   "status": "A"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "M. Aslam",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-01",
+   "status": "A"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Naveed (BBQ)",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-22",
+   "status": "A"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-23",
+   "status": "A"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-24",
+   "status": "A"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-25",
+   "status": "A"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-26",
+   "status": "A"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-27",
+   "status": "A"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-28",
+   "status": "A"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Zain (BBQ)",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "M.Awais",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-06",
+   "status": "A"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-07",
+   "status": "A"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-08",
+   "status": "A"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-09",
+   "status": "A"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-10",
+   "status": "A"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-11",
+   "status": "A"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-12",
+   "status": "A"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-13",
+   "status": "A"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-14",
+   "status": "A"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-18",
+   "status": "A"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-20",
+   "status": "A"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-21",
+   "status": "A"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-22",
+   "status": "A"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-23",
+   "status": "A"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-24",
+   "status": "A"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-25",
+   "status": "A"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-26",
+   "status": "A"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "ALi (pak Ada)/Ghazanfar",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Husain (pak Ada)",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-25",
+   "status": "A"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-26",
+   "status": "A"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-27",
+   "status": "A"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Ahmed Sharef (kitcn)",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-07",
+   "status": "A"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-16",
+   "status": "A"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-17",
+   "status": "A"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Hammad",
+   "date": "2026-11-30",
+   "status": "A"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-05",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Saifullah",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-02",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-05",
+   "status": "A"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-21",
+   "status": "A"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-27",
+   "status": "A"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Usman (Tandoor)",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-01",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-02",
+   "status": "A"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-05",
+   "status": "A"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-22",
+   "status": "A"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-23",
+   "status": "A"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-24",
+   "status": "A"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-25",
+   "status": "A"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-26",
+   "status": "A"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-28",
+   "status": "A"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-29",
+   "status": "A"
+  },
+  {
+   "name": "M Naved (Tandoor)",
+   "date": "2026-11-30",
+   "status": "A"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-01",
+   "status": "A"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-02",
+   "status": "A"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-03",
+   "status": "A"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-05",
+   "status": "A"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-06",
+   "status": "A"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-07",
+   "status": "A"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-09",
+   "status": "A"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-10",
+   "status": "A"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-11",
+   "status": "A"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-12",
+   "status": "A"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-13",
+   "status": "A"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-14",
+   "status": "A"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-15",
+   "status": "A"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-16",
+   "status": "A"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-17",
+   "status": "A"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-18",
+   "status": "A"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-20",
+   "status": "A"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Allah Dita",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-01",
+   "status": "A"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-02",
+   "status": "A"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-03",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-04",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-05",
+   "status": "A"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-08",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-12",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-15",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-19",
+   "status": "A"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-28",
+   "status": "A"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "Shabh",
+   "date": "2026-11-30",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-06",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-07",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-09",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-10",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-11",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-13",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-14",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-16",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-17",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-18",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-19",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-20",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-21",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-22",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-23",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-24",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-25",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-26",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-27",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-28",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-29",
+   "status": "P"
+  },
+  {
+   "name": "AMAR KITCHN",
+   "date": "2026-11-30",
+   "status": "P"
+  }
+ ],
+ "customers": [
+  {
+   "code": "F-67103",
+   "name": "Fri Chicks (N.Exp)",
+   "phone": "",
+   "address": "Fri-Chicks",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-001",
+   "name": "Bhai Asif Gara",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-002",
+   "name": "Bhai Atif Gara",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-003",
+   "name": "Bhai Asif Shazad",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-004",
+   "name": "Hassan Gondal",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-005",
+   "name": "Naeen E Mart",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-006",
+   "name": "Chand Traders",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-007",
+   "name": "Rana Islam",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-008",
+   "name": "Ranjha Asla House",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-009",
+   "name": "Ranjha Asla Bhai",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-010",
+   "name": "Jani Dera B-ASIF",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-011",
+   "name": "Ahmed Sher Gara",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "S-012",
+   "name": "Mohsin SB (fc)",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-013",
+   "name": "Sajid Mistri",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-014",
+   "name": "Ziafat Gara",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-015",
+   "name": "Ali Elec",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-016",
+   "name": "Daniyal Ansari",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-017",
+   "name": "Daniyal Shah",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "S-018",
+   "name": "Haseeb Waiter (FC)",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-019",
+   "name": "Lakri wala",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-020",
+   "name": "Fahad Gondal",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-021",
+   "name": "Rasheed Ksai",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "S-022",
+   "name": "Saqib FC",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-023",
+   "name": "Shaker Sab",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-024",
+   "name": "Mudsar EGG shop",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "S-025",
+   "name": "Abdullah WaiteR (FC)",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": true
+  },
+  {
+   "code": "S-026",
+   "name": "Umair Waiter (FC)",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-027",
+   "name": "Tasawar Ansari",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-028",
+   "name": "Usman Sial",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-029",
+   "name": "Zain Cloth House",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-030",
+   "name": "Haji Flak Sher",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-031",
+   "name": "Tanver Gondal",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-032",
+   "name": "Baji 19 cHK",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-033",
+   "name": "Rana Chand",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-034",
+   "name": "panjabi pehanawa  shop",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-035",
+   "name": "Bahader Gara",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-036",
+   "name": "Hussnan Safai",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-037",
+   "name": "Warish enter Price",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "S-038",
+   "name": "AMMAR",
+   "phone": "0300-1234567",
+   "address": "STAFF",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-039",
+   "name": "Muhammad ali",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-040",
+   "name": "ibad Gondal",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-041",
+   "name": "Sanaullah Lakri wala",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-042",
+   "name": "Attaullah Lakri wala",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-043",
+   "name": "Saqib fc",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-044",
+   "name": "Qasim Harel",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-045",
+   "name": "Muhammad 21chk",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-046",
+   "name": "Fri Chicks (Iiaqat Iqbal)",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "S-047",
+   "name": "Usman Tandori",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-048",
+   "name": "Waqar |Ranjha",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "S-049",
+   "name": "ZAIN BBQ",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": true
+  },
+  {
+   "code": "S-050",
+   "name": "ALLAH DITA",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": true
+  },
+  {
+   "code": "S-051",
+   "name": "DANISH SHEF",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": true
+  },
+  {
+   "code": "S-052",
+   "name": "RIZWAN MUSLI",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": true
+  },
+  {
+   "code": "S-053",
+   "name": "SAHAB BAHADAR",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-054",
+   "name": "Ziafat Gara(SON)",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "S-055",
+   "name": "WALEED WAITER",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": true
+  },
+  {
+   "code": "S-056",
+   "name": "AWAIS SHEF(FC)",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": true
+  },
+  {
+   "code": "S-057",
+   "name": "ASLAM SHEF(FC)",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": true
+  },
+  {
+   "code": "S-058",
+   "name": "AHMED SHEF(FC)",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": true
+  },
+  {
+   "code": "S-059",
+   "name": "ANDLEEB AHMED (FC)",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-060",
+   "name": "JANI BEST",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-061",
+   "name": "UMAIR LAK",
+   "phone": "",
+   "address": "KOt Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-062",
+   "name": "Ansar Munshi",
+   "phone": "",
+   "address": "KOt Momin",
+   "in_dashboard": true
+  },
+  {
+   "code": "C-063",
+   "name": "Bella",
+   "phone": "",
+   "address": "kOt Momin",
+   "in_dashboard": false
+  },
+  {
+   "code": "C-064",
+   "name": "Sheikh Roman",
+   "phone": "",
+   "address": "kOt Momin",
+   "in_dashboard": false
+  },
+  {
+   "code": "C-065",
+   "name": "Zain (Murad Town)",
+   "phone": "",
+   "address": "kOt Momin",
+   "in_dashboard": false
+  },
+  {
+   "code": "C-066",
+   "name": "Brite Office",
+   "phone": "",
+   "address": "kOt Momin",
+   "in_dashboard": false
+  },
+  {
+   "code": "C-067",
+   "name": "DR ASIF",
+   "phone": "",
+   "address": "kOt Momin",
+   "in_dashboard": false
+  },
+  {
+   "code": "S-068",
+   "name": "ADIL  FC",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": false
+  },
+  {
+   "code": "C-069",
+   "name": "nawaz shreef school",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": false
+  },
+  {
+   "code": "S-070",
+   "name": "asad fc",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": false
+  },
+  {
+   "code": "C-071",
+   "name": "Waqas Iqbal Gara",
+   "phone": "",
+   "address": "kOt Momin",
+   "in_dashboard": false
+  },
+  {
+   "code": "C-072",
+   "name": "mukathar mehera ka",
+   "phone": "",
+   "address": "Fri-Chicks",
+   "in_dashboard": false
+  },
+  {
+   "code": "C-73",
+   "name": "kashi gondal",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": false
+  },
+  {
+   "code": "S- 74",
+   "name": "allah yar",
+   "phone": "",
+   "address": "STAFF",
+   "in_dashboard": false
+  },
+  {
+   "code": "C-75",
+   "name": "noman al noor pump",
+   "phone": "",
+   "address": "Kot Momin",
+   "in_dashboard": false
+  }
+ ],
+ "customer_transactions": [
+  {
+   "date": "2026-10-31",
+   "party": "Bhai Asif Gara",
+   "description": "Closing balnce",
+   "debit": 45440.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Bhai Atif Gara",
+   "description": "Closing balnce",
+   "debit": 552565.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Bhai Asif Shazad",
+   "description": "Closing balnce",
+   "debit": 16200.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Hassan Gondal",
+   "description": "Closing balnce",
+   "debit": 400.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Naeen E Mart",
+   "description": "Closing balnce",
+   "debit": 4850.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Chand Traders",
+   "description": "Closing balnce",
+   "debit": 10090.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Rana Islam",
+   "description": "Closing balnce",
+   "debit": 790.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Ranjha Asla House",
+   "description": "Closing balnce",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Ranjha Asla Bhai",
+   "description": "Closing balnce",
+   "debit": 3340.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Jani Dera B-ASIF",
+   "description": "Closing balnce",
+   "debit": 2200.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Ahmed Sher Gara",
+   "description": "Closing balnce",
+   "debit": 1540.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Mohsin SB (fc)",
+   "description": "Closing balnce",
+   "debit": 15900.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Sajid Mistri",
+   "description": "Closing balnce",
+   "debit": 4460.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Ziafat Gara",
+   "description": "Closing balnce",
+   "debit": 6180.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Ali Elec",
+   "description": "Closing balnce",
+   "debit": 200.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Daniyal Ansari",
+   "description": "Closing balnce",
+   "debit": 1300.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Daniyal Shah",
+   "description": "Closing balnce",
+   "debit": 1600.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Haseeb Waiter (FC)",
+   "description": "Closing balnce",
+   "debit": 1220.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Lakri wala",
+   "description": "Closing balnce",
+   "debit": 1300.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Fahad Gondal",
+   "description": "Closing balnce",
+   "debit": 225160.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Rasheed Ksai",
+   "description": "Closing balnce",
+   "debit": 1220.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Saqib FC",
+   "description": "Closing balnce",
+   "debit": 4430.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Shaker Sab",
+   "description": "Closing balnce",
+   "debit": 164970.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Abdullah WaiteR (FC)",
+   "description": "Closing balnce",
+   "debit": 3850.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Umair Waiter (FC)",
+   "description": "Closing balnce",
+   "debit": 1050.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Tasawar Ansari",
+   "description": "Closing balnce",
+   "debit": 22240.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Usman Sial",
+   "description": "Closing balnce",
+   "debit": 17200.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Zain Cloth House",
+   "description": "Closing balnce",
+   "debit": 1850.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Haji Flak Sher",
+   "description": "Closing balnce",
+   "debit": 24210.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Baji 19 cHK",
+   "description": "Closing balnce",
+   "debit": 5450.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Bahader Gara",
+   "description": "Closing balnce",
+   "debit": 13280.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Hussnan Safai",
+   "description": "Closing balnce",
+   "debit": 380.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Warish enter Price",
+   "description": "Closing balnce",
+   "debit": 940.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "AMMAR",
+   "description": "2 days balance",
+   "debit": 1400.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Muhammad ali",
+   "description": "Closing balnce",
+   "debit": 2150.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Rana Chand",
+   "description": "Closing balnce",
+   "debit": 1770.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Tanver Gondal",
+   "description": "Closing balnce",
+   "debit": 150.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Mudsar EGG shop",
+   "description": "Closing balnce",
+   "debit": 1910.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Sabh D/w",
+   "description": "Closing balnce",
+   "debit": 0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Usman Tandori",
+   "description": "Closing balnce",
+   "debit": 46000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Usman Tandori",
+   "description": "CASH RECIVED FROM ANDLEEB",
+   "debit": 65000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "ZAIN BBQ",
+   "description": "Closing balnce",
+   "debit": 200000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "ALLAH DITA",
+   "description": "Closing balnce",
+   "debit": 15000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "DANISH SHEF",
+   "description": "Closing balnce",
+   "debit": 30000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "RIZWAN MUSLI",
+   "description": "Closing balnce",
+   "debit": 15000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "SAHAB BAHADAR",
+   "description": "Closing balnce",
+   "debit": 1100.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "Ziafat Gara(SON)",
+   "description": "Closing balnce",
+   "debit": 2670.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "ASLAM SHEF(FC)",
+   "description": "Closing balnce",
+   "debit": 250000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "AWAIS SHEF(FC)",
+   "description": "Closing balnce",
+   "debit": 300000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "AHMED SHEF(FC)",
+   "description": "Closing balnce",
+   "debit": 220000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-01",
+   "party": "ibad Gondal",
+   "description": "Closing balnce",
+   "debit": 4100.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-02",
+   "party": "ibad Gondal",
+   "description": "recived by company expence",
+   "debit": 0,
+   "credit": 4100.0
+  },
+  {
+   "date": "2026-11-02",
+   "party": "Sanaullah Lakri wala",
+   "description": "Bill N-219709",
+   "debit": 1960.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-02",
+   "party": "Attaullah Lakri wala",
+   "description": "Bill N-219682",
+   "debit": 2260.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-02",
+   "party": "Saqib fc",
+   "description": "Bill N-219693",
+   "debit": 500.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-03",
+   "party": "Qasim Harel",
+   "description": "Bill N-219794",
+   "debit": 2460.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-03",
+   "party": "Bhai Asif Shazad",
+   "description": "Bill N-219732",
+   "debit": 1100.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-03",
+   "party": "Muhammad 21chk",
+   "description": "Bill N-219776",
+   "debit": 2400.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-04",
+   "party": "Waqar |Ranjha",
+   "description": "OPENING BALNCE",
+   "debit": 2460.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-04",
+   "party": "Waqar |Ranjha",
+   "description": "RECEIVING",
+   "debit": 0,
+   "credit": 2460.0
+  },
+  {
+   "date": "2026-11-04",
+   "party": "Waqar |Ranjha",
+   "description": "Bill N  219844",
+   "debit": 550.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-04",
+   "party": "Qasim Harel",
+   "description": "Bill N-219794 Boss Jazzcash",
+   "debit": 0,
+   "credit": 2460.0
+  },
+  {
+   "date": "2026-11-05",
+   "party": "Bhai Atif Gara",
+   "description": "Bill N  220045",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-01",
+   "party": "Fri Chicks (Iiaqat Iqbal)",
+   "description": "OPENING BALANCE",
+   "debit": 0,
+   "credit": 472439.0
+  },
+  {
+   "date": "2026-11-05",
+   "party": "Usman tandori",
+   "description": "Bill N 220061",
+   "debit": 16000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-05",
+   "party": "Hassan Gondal",
+   "description": "bill n 219983",
+   "debit": 700.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-05",
+   "party": "Hassan Gondal",
+   "description": "bill n 219983",
+   "debit": 0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-05",
+   "party": "Fri Chicks",
+   "description": "Bill N 220046",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "Bhai Atif Gara",
+   "description": "RECEVIED BY ANDLLEB",
+   "debit": 0,
+   "credit": 100000.0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "Haji Flak Sher",
+   "description": "bill n 220016",
+   "debit": 5100.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "RIZWAN MUSLI",
+   "description": "ELECTRICITY BILLN PAID BY LIAQAT IQBAL",
+   "debit": 6600.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "Usman Sial",
+   "description": "DOOD BILL(OCT)",
+   "debit": 0,
+   "credit": 24480.0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "Fri Chicks (N.Exp)",
+   "description": "Closing balance",
+   "debit": 50.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-07",
+   "party": "Saqib FC",
+   "description": "recevied by andalib",
+   "debit": 0,
+   "credit": 3000.0
+  },
+  {
+   "date": "2026-11-07",
+   "party": "Usman Tandori",
+   "description": "recevied by andalib",
+   "debit": 0,
+   "credit": 13000.0
+  },
+  {
+   "date": "2026-11-07",
+   "party": "JANI BEST",
+   "description": "FOOD BILL",
+   "debit": 1250.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-07",
+   "party": "UMAIR LAK",
+   "description": "FOOD BILL",
+   "debit": 1500.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-08",
+   "party": "Ranjha Asla House",
+   "description": "FOOD BILL",
+   "debit": 1100.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-08",
+   "party": "Hassan Gondal",
+   "description": "FOOD BILL",
+   "debit": 200.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-08",
+   "party": "Ansar Munshi",
+   "description": "FOOD BILL",
+   "debit": 2550.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-08",
+   "party": "Mudsar EGG shop",
+   "description": "FOOD BILL",
+   "debit": 4300.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-10",
+   "party": "Tasawar Ansari",
+   "description": "FOOD BILL",
+   "debit": 2910.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-10",
+   "party": "Warish enter Price",
+   "description": "FOOD BILL",
+   "debit": 2400.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-10",
+   "party": "Haji Flak Sher",
+   "description": "FOOD BILL",
+   "debit": 11910.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-10",
+   "party": "JANI BEST",
+   "description": "FOOD BILL",
+   "debit": 1000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-11",
+   "party": "Bella",
+   "description": "FooD BILL",
+   "debit": 950.0,
+   "credit": 0.0
+  },
+  {
+   "date": "2026-11-11",
+   "party": "ANDLEEB AHMED (FC)",
+   "description": "FooD BILL",
+   "debit": 5310.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-12",
+   "party": "Fri Chicks (Iiaqat Iqbal)",
+   "description": "Bill N 220866",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-12",
+   "party": "Bhai Atif Gara",
+   "description": "Bill N 220865",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-12",
+   "party": "Bhai Asif Shazad",
+   "description": "Food Bill",
+   "debit": 4110.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-12",
+   "party": "JANI BEST",
+   "description": "Food Bill",
+   "debit": 1330.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-13",
+   "party": "AMMAR",
+   "description": "Food Bill",
+   "debit": 900.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-13",
+   "party": "UMAIR LAK",
+   "description": "Food Bill",
+   "debit": 300.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-14",
+   "party": "UMAIR LAK",
+   "description": "Food Bill",
+   "debit": 2600.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-14",
+   "party": "Fri Chicks (Iiaqat Iqbal)",
+   "description": "paid fish bill (ashfaq bhai)",
+   "debit": 0,
+   "credit": 100000.0
+  },
+  {
+   "date": "2026-11-15",
+   "party": "AHMED SHEF(FC)",
+   "description": "Food Bill",
+   "debit": 250.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-15",
+   "party": "Sheikh Roman",
+   "description": "Food Bill",
+   "debit": 2000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-16",
+   "party": "Bhai Atif Gara",
+   "description": "recived MOHSIN",
+   "debit": 0,
+   "credit": 150000.0
+  },
+  {
+   "date": "2026-11-16",
+   "party": "Tasawar Ansari",
+   "description": "Food Bill",
+   "debit": 3290.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-16",
+   "party": "JANI BEST",
+   "description": "Food Bill",
+   "debit": 1800.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-16",
+   "party": "Brite Office",
+   "description": "Food Bill",
+   "debit": 1300.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-16",
+   "party": "zain (Murad Town)",
+   "description": "Food Bill",
+   "debit": 3100.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-17",
+   "party": "zain (Murad Town)",
+   "description": "RECIVED  EASY PASA",
+   "debit": 0,
+   "credit": 3100.0
+  },
+  {
+   "date": "2026-11-18",
+   "party": "ZAIN BBQ",
+   "description": "Food Bill",
+   "debit": 640.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-18",
+   "party": "Rana Islam",
+   "description": "Food Bill",
+   "debit": 1500.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-18",
+   "party": "DR ASIF",
+   "description": "Food Bill",
+   "debit": 3450.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-18",
+   "party": "ADIL  FC",
+   "description": "Food Bill",
+   "debit": 800.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-18",
+   "party": "ALLAH DITA",
+   "description": "ADVANCE",
+   "debit": 3000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-19",
+   "party": "ADIL  FC",
+   "description": "Qasim pending wasol",
+   "debit": 0,
+   "credit": 800.0
+  },
+  {
+   "date": "2026-11-19",
+   "party": "Bhai Atif Gara",
+   "description": "dage bill",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-19",
+   "party": "Fri Chicks (Iiaqat Iqbal)",
+   "description": "dage bill",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-19",
+   "party": "Fri Chicks (N.Exp)",
+   "description": "bill (ibaad)",
+   "debit": 0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-20",
+   "party": "Sanaullah Lakri wala",
+   "description": "food bill",
+   "debit": 19500.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-20",
+   "party": "Fri Chicks (Iiaqat Iqbal)",
+   "description": "paid to k@ns @ subrosoo",
+   "debit": 0,
+   "credit": 75000.0
+  },
+  {
+   "date": "2026-11-20",
+   "party": "panjabi pehanawa  shop",
+   "description": "bill food",
+   "debit": 650.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-21",
+   "party": "Brite Office",
+   "description": "bill food",
+   "debit": 800.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-21",
+   "party": "Bella",
+   "description": "Boss Online",
+   "debit": 0,
+   "credit": 950.0
+  },
+  {
+   "date": "2026-11-21",
+   "party": "Waqar |Ranjha",
+   "description": "food bill",
+   "debit": 1160.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-21",
+   "party": "nawaz shreef school",
+   "description": "food bill",
+   "debit": 700.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-22",
+   "party": "ASLAM SHEF(FC)",
+   "description": "food bill",
+   "debit": 1520.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-22",
+   "party": "asad fc",
+   "description": "food bill",
+   "debit": 500.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-22",
+   "party": "Bahader Gara",
+   "description": "food bill",
+   "debit": 360.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-23",
+   "party": "Bhai Atif Gara",
+   "description": "food bill",
+   "debit": 260.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-24",
+   "party": "Waqar |Ranjha",
+   "description": "food bill",
+   "debit": 11260.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-24",
+   "party": "Ranjha Asla House",
+   "description": "food bill",
+   "debit": 400.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-24",
+   "party": "Abdullah WaiteR (FC)",
+   "description": "food bill",
+   "debit": 1790.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-24",
+   "party": "UMAIR LAK",
+   "description": "food bill",
+   "debit": 1400.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-25",
+   "party": "Zain Cloth House",
+   "description": "food bill",
+   "debit": 1190.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-25",
+   "party": "panjabi pehanawa  shop",
+   "description": "paid",
+   "debit": 0,
+   "credit": 650.0
+  },
+  {
+   "date": "2026-11-25",
+   "party": "Ali Elec",
+   "description": "paid",
+   "debit": 0,
+   "credit": 200.0
+  },
+  {
+   "date": "2026-11-25",
+   "party": "Brite Office",
+   "description": "paid",
+   "debit": 0,
+   "credit": 1300.0
+  },
+  {
+   "date": "2026-11-25",
+   "party": "UMAIR LAK",
+   "description": "paid",
+   "debit": 0,
+   "credit": 2600.0
+  },
+  {
+   "date": "2026-11-25",
+   "party": "mukathar mehera ka",
+   "description": "advanced  1300 per hed",
+   "debit": 0,
+   "credit": 50000.0
+  },
+  {
+   "date": "2026-11-25",
+   "party": "asad fc",
+   "description": "Boss Online jazzcash",
+   "debit": 0,
+   "credit": 500.0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "Baji 19 cHK",
+   "description": "Boss Online easypaisa",
+   "debit": 0,
+   "credit": 5450.0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "Fri Chicks (Iiaqat Iqbal)",
+   "description": "dage bill",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "Bhai Atif Gara",
+   "description": "dage bill",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "Waqas Iqbal Gara",
+   "description": "Net Cash",
+   "debit": 1500.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "Waqas Iqbal Gara",
+   "description": "food bill",
+   "debit": 1430.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "Hassan Gondal",
+   "description": "food bill",
+   "debit": 150.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "DR ASIF",
+   "description": "boss jazcash recived",
+   "debit": 0,
+   "credit": 3450.0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "DR ASIF",
+   "description": "boss jazcash recived",
+   "debit": 0,
+   "credit": 1350.0
+  },
+  {
+   "date": "2026-11-28",
+   "party": "Saqib FC",
+   "description": "food bill",
+   "debit": 1450.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-28",
+   "party": "Hassan Gondal",
+   "description": "food bill",
+   "debit": 750.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-28",
+   "party": "Zain (Murad Town)",
+   "description": "food bill",
+   "debit": 2650.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-29",
+   "party": "Muhammad 21chk",
+   "description": "andleb forword boss easypaisa",
+   "debit": 0,
+   "credit": 2400.0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "Bhai Atif Gara",
+   "description": "Mohsin wasol Office",
+   "debit": 0,
+   "credit": 100000.0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "Fri Chicks (Iiaqat Iqbal)",
+   "description": "recived back",
+   "debit": 60000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-05",
+   "party": "Fri Chicks (Iiaqat Iqbal)",
+   "description": "dage bill",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-29",
+   "party": "Saqib FC",
+   "description": "food bill",
+   "debit": 3700.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-29",
+   "party": "DR ASIF",
+   "description": "food bill",
+   "debit": 990.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-29",
+   "party": "kashi gondal",
+   "description": "food bill",
+   "debit": 1900.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-29",
+   "party": "allah yar",
+   "description": "food bill",
+   "debit": 650.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-29",
+   "party": "AHMED SHEF(FC)",
+   "description": "recived",
+   "debit": 0,
+   "credit": 250.0
+  },
+  {
+   "date": "2026-11-30",
+   "party": "DR ASIF",
+   "description": "recived",
+   "debit": 990.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-12-30",
+   "party": "noman al noor pump",
+   "description": "food bill",
+   "debit": 0,
+   "credit": 4220.0
+  }
+ ],
+ "vendors": [
+  {
+   "code": "V-001",
+   "name": "ADEEL ANSARI",
+   "category": "MERCHANT",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-002",
+   "name": "ALEEM KHAN",
+   "category": "KOYALA",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-003",
+   "name": "BHAI ASHFAQ",
+   "category": "SARGODHA",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-004",
+   "name": "DIAMOND CHEESE",
+   "category": "CHEESE",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-005",
+   "name": "HAJI FALAK",
+   "category": "TRADERS",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-006",
+   "name": "HAJI MANZOOR",
+   "category": "TRADERS",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-007",
+   "name": "HARIS TRADERS",
+   "category": "TRADERS",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-008",
+   "name": "K&NS",
+   "category": "FOODS",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-009",
+   "name": "ATAULLAH",
+   "category": "LAKAR",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-010",
+   "name": "MUBEEN",
+   "category": "ELECTRIC STORE",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-011",
+   "name": "MUDASIR SBH",
+   "category": "EGG SHOP",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-012",
+   "name": "MUSA PETROLIUM",
+   "category": "TRADERS",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-013",
+   "name": "PEPSI WARICH",
+   "category": "TRADERS",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-014",
+   "name": "QASAM",
+   "category": "GAS CYLINDER",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-015",
+   "name": "RANA CHAND",
+   "category": "VEGI",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-016",
+   "name": "RANA ISLAM",
+   "category": "CHICKEN SHOP",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-017",
+   "name": "RANA SAIF",
+   "category": "CHICKEN SHOP",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-018",
+   "name": "RANA ZAFAR",
+   "category": "TRADERS",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-019",
+   "name": "RASHEED",
+   "category": "BEEF MUTTON",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-020",
+   "name": "SAFDAR",
+   "category": "CHARBI",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-021",
+   "name": "SANAULLAH",
+   "category": "LAKAR",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-022",
+   "name": "SHABAZ",
+   "category": "MILK SHOP",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-023",
+   "name": "SUBROSO",
+   "category": "TRADERS",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-024",
+   "name": "TANVEER",
+   "category": "FOODS SGD",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-025",
+   "name": "BILO",
+   "category": "TRADERS",
+   "phone": "",
+   "in_dashboard": true
+  },
+  {
+   "code": "V-026",
+   "name": "KHURAM KETHCUP",
+   "category": "TRADERS",
+   "phone": "",
+   "in_dashboard": false
+  },
+  {
+   "code": "V-027",
+   "name": "Amir shazad",
+   "category": "TRADERS",
+   "phone": "",
+   "in_dashboard": false
+  },
+  {
+   "code": "V-028",
+   "name": "USMAN SIAL",
+   "category": "DAIRY",
+   "phone": "",
+   "in_dashboard": false
+  },
+  {
+   "code": "V-029",
+   "name": "HICO",
+   "category": "ICE CREAM",
+   "phone": "",
+   "in_dashboard": false
+  },
+  {
+   "code": "V-031",
+   "name": "royal printer  lahore fahad",
+   "category": "printing",
+   "phone": "",
+   "in_dashboard": false
+  },
+  {
+   "code": "V-032",
+   "name": "SUBHAN",
+   "category": "ALMUNIUM",
+   "phone": "",
+   "in_dashboard": false
+  },
+  {
+   "code": "V-033",
+   "name": "N EXP",
+   "category": "fc",
+   "phone": "",
+   "in_dashboard": false
+  },
+  {
+   "code": "V-034",
+   "name": "arsalan delivery",
+   "category": "",
+   "phone": "",
+   "in_dashboard": false
+  },
+  {
+   "code": "V-035",
+   "name": "shopper bag sagheer fasalabad",
+   "category": "shopper traders",
+   "phone": "",
+   "in_dashboard": false
+  }
+ ],
+ "vendor_transactions": [
+  {
+   "date": "2026-10-31",
+   "party": "ADEEL ANSARI",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 273689.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "ALEEM KHAN",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 97475.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "BHAI ASHFAQ",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 85330.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "DIAMOND CHEESE",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 0.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "HAJI FALAK",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 197200.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "HAJI MANZOOR",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 66800.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "HARIS TRADERS",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 94294.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "K&NS",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 0.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "ATAULLAH",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 71400.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "MUBEEN",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 6640.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "MUDASIR SBH",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 103678.4
+  },
+  {
+   "date": "2026-10-31",
+   "party": "MUSA PETROLIUM",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 33000.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "PEPSI WARICH",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 65198.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "QASAM",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 75600.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "RANA CHAND",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 30650.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "RANA ISLAM",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 201520.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "RANA SAIF",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 0.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "RANA ZAFAR",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 83720.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "RASHEED",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 40815.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "SAFDAR",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 1000.0
+  },
+  {
+   "date": "2026-11-08",
+   "party": "SANAULLAH",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 79000.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "SHABAZ",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 81745.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "SUBROSO",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 0.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "TANVEER",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 23320.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "BILO",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 0.0
+  },
+  {
+   "date": "2026-11-10",
+   "party": "RANA ZAFAR",
+   "description": "food bill",
+   "debit": 1800.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-11",
+   "party": "RANA ZAFAR",
+   "description": "silla Rice",
+   "debit": 0,
+   "credit": 6000.0
+  },
+  {
+   "date": "2026-11-12",
+   "party": "ADEEL ANSARI",
+   "description": "GROCERY",
+   "debit": 0,
+   "credit": 55980.0
+  },
+  {
+   "date": "2026-11-16",
+   "party": "ADEEL ANSARI",
+   "description": "bill (PAID BY ANDLEEB)",
+   "debit": 307800.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-17",
+   "party": "ADEEL ANSARI",
+   "description": "GROCERY",
+   "debit": 0,
+   "credit": 170325.0
+  },
+  {
+   "date": "2026-11-17",
+   "party": "DIAMOND CHEESE",
+   "description": "Account pay",
+   "debit": 87940.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-17",
+   "party": "MUSA PETROLIUM",
+   "description": "Account pay",
+   "debit": 33033.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-16",
+   "party": "RANA ISLAM",
+   "description": "paid cash",
+   "debit": 53000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-17",
+   "party": "RANA ISLAM",
+   "description": "paid account",
+   "debit": 16190.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-17",
+   "party": "HAJI MANZOOR",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 50300.0
+  },
+  {
+   "date": "2026-11-17",
+   "party": "HAJI MANZOOR",
+   "description": "cash pay",
+   "debit": 50000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-17",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 11100.0
+  },
+  {
+   "date": "2026-11-17",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-17",
+   "party": "RASHEED",
+   "description": "paid",
+   "debit": 15000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-16",
+   "party": "RASHEED",
+   "description": "parchasing Beef 4.5kg",
+   "debit": 0,
+   "credit": 6075.0
+  },
+  {
+   "date": "2026-11-18",
+   "party": "RASHEED",
+   "description": "parchasing Mutton4.350kg",
+   "debit": 0,
+   "credit": 10000.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "khuram catchup",
+   "description": "CLOSING BALANCE",
+   "debit": 0,
+   "credit": 21000.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "K&NS",
+   "description": "paid online",
+   "debit": 0.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-01",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-01",
+   "party": "RASHEED",
+   "description": "paid",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-01",
+   "party": "khuram catchup",
+   "description": "paid online",
+   "debit": 21000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-01",
+   "party": "RANA ISLAM",
+   "description": "paid online",
+   "debit": 26900.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-01",
+   "party": "ADEEL ANSARI",
+   "description": "paid",
+   "debit": 50000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-01",
+   "party": "SAFDAR",
+   "description": "paid",
+   "debit": 1000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-18",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 16500.0
+  },
+  {
+   "date": "2026-11-02",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-02",
+   "party": "RASHEED",
+   "description": "paid",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-02",
+   "party": "QASAM",
+   "description": "paid",
+   "debit": 35000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-02",
+   "party": "HARIS TRADERS",
+   "description": "paid",
+   "debit": 50000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-02",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 24700.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-02",
+   "party": "SANAULLAH",
+   "description": "paid",
+   "debit": 20000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-03",
+   "party": "SANAULLAH",
+   "description": "paid",
+   "debit": 30000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-03",
+   "party": "QASAM",
+   "description": "paid",
+   "debit": 20000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-04",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-04",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 21820.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-04",
+   "party": "ADEEL ANSARI",
+   "description": "paid",
+   "debit": 50000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-04",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 13100.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-04",
+   "party": "Amir shazad",
+   "description": "PAID",
+   "debit": 13150.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-04",
+   "party": "Amir shazad",
+   "description": "Parchasing",
+   "debit": 0,
+   "credit": 13150.0
+  },
+  {
+   "date": "2026-11-05",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-05",
+   "party": "MUBEEN",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-05",
+   "party": "SANAULLAH",
+   "description": "paid",
+   "debit": 25000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-05",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 16066.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "ATAULLAH",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "ATAULLAH",
+   "description": "paid",
+   "debit": 25000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "SANAULLAH",
+   "description": "paid",
+   "debit": 25000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "RANA ZAFAR",
+   "description": "paid",
+   "debit": 15000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "RASHEED",
+   "description": "paid",
+   "debit": 105600.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "SUBROSO",
+   "description": "paid",
+   "debit": 41600.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "K&NS",
+   "description": "paid",
+   "debit": 78000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-07",
+   "party": "RASHEED",
+   "description": "paid",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-07",
+   "party": "HARIS TRADERS",
+   "description": "paid",
+   "debit": 44500.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-07",
+   "party": "RASHEED",
+   "description": "paid",
+   "debit": 18900.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-08",
+   "party": "QASAM",
+   "description": "paid",
+   "debit": 20000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-08",
+   "party": "HAJI MANZOOR",
+   "description": "paid",
+   "debit": 70000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-08",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 20000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-08",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-09",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 17400.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-10",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-10",
+   "party": "SHABAZ",
+   "description": "paid",
+   "debit": 20000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-10",
+   "party": "QASAM",
+   "description": "paid",
+   "debit": 20000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-10",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 16070.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-10",
+   "party": "Amir shazad",
+   "description": "paid",
+   "debit": 13050.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-10",
+   "party": "DIAMOND CHEESE",
+   "description": "paid",
+   "debit": 87150.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-10",
+   "party": "royal printer  lahore fahad",
+   "description": "paid",
+   "debit": 21021.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-10",
+   "party": "PEPSI WARICH",
+   "description": "paid",
+   "debit": 65000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-11",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-11",
+   "party": "RASHEED",
+   "description": "paid",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-11",
+   "party": "SAFDAR",
+   "description": "paid",
+   "debit": 1700.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-11",
+   "party": "ALEEM KHAN",
+   "description": "paid",
+   "debit": 90000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-11",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 25500.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-12",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-12",
+   "party": "USMAN SIAL",
+   "description": "paid",
+   "debit": 7000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-12",
+   "party": "HICO",
+   "description": "PAID",
+   "debit": 15015.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-12",
+   "party": "RANA ISLAM",
+   "description": "PAID",
+   "debit": 14190.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-13",
+   "party": "RANA CHAND",
+   "description": "PAID",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-13",
+   "party": "RASHEED",
+   "description": "PAID",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-13",
+   "party": "RANA ISLAM",
+   "description": "PAID",
+   "debit": 15600.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-13",
+   "party": "K&NS",
+   "description": "PAID",
+   "debit": 86000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-13",
+   "party": "SUBROSO",
+   "description": "PAID",
+   "debit": 41600.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-14",
+   "party": "RANA CHAND",
+   "description": "PAID",
+   "debit": 3000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-14",
+   "party": "QASAM",
+   "description": "PAID",
+   "debit": 40000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-14",
+   "party": "HARIS TRADERS",
+   "description": "PAID",
+   "debit": 25000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-15",
+   "party": "RANA CHAND",
+   "description": "PAID",
+   "debit": 3000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-18",
+   "party": "RANA CHAND",
+   "description": "PAID",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-18",
+   "party": "RANA ISLAM",
+   "description": "PAID",
+   "debit": 11100.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-18",
+   "party": "QASAM",
+   "description": "PAID",
+   "debit": 30000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-18",
+   "party": "SUBHAN",
+   "description": "PAID",
+   "debit": 25000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-14",
+   "party": "SUBHAN",
+   "description": "PAID",
+   "debit": 25000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "N EXP",
+   "description": "PAID",
+   "debit": 257571.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "HICO",
+   "description": "PAID",
+   "debit": 19850.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-01",
+   "party": "RANA ISLAM",
+   "description": "PAID",
+   "debit": 26910.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "RANA ISLAM",
+   "description": "PAID",
+   "debit": 16800.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-07",
+   "party": "RANA ISLAM",
+   "description": "PAID",
+   "debit": 18900.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-01",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 16070.0
+  },
+  {
+   "date": "2026-11-02",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 14190.0
+  },
+  {
+   "date": "2026-11-03",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 52700.0
+  },
+  {
+   "date": "2026-11-04",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 15600.0
+  },
+  {
+   "date": "2026-11-05",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 30350.0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 20950.0
+  },
+  {
+   "date": "2026-11-07",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 24780.0
+  },
+  {
+   "date": "2026-11-08",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 25650.0
+  },
+  {
+   "date": "2026-11-09",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 15510.0
+  },
+  {
+   "date": "2026-11-10",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 10860.0
+  },
+  {
+   "date": "2026-11-11",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 13000.0
+  },
+  {
+   "date": "2026-11-12",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 27970.0
+  },
+  {
+   "date": "2026-11-13",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 3770.0
+  },
+  {
+   "date": "2026-11-14",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 19380.0
+  },
+  {
+   "date": "2026-11-15",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 44270.0
+  },
+  {
+   "date": "2026-11-16",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 16190.0
+  },
+  {
+   "date": "2026-11-19",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 20740.0
+  },
+  {
+   "date": "2026-11-19",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-19",
+   "party": "RASHEED",
+   "description": "paid",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-19",
+   "party": "N EXP",
+   "description": "paid 1 gatuu  rice drinks",
+   "debit": 30000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-19",
+   "party": "SANAULLAH",
+   "description": "paid",
+   "debit": 20000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-19",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 16500.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-02",
+   "party": "ATAULLAH",
+   "description": "food bill",
+   "debit": 2260.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-02",
+   "party": "SANAULLAH",
+   "description": "food bill",
+   "debit": 1960.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-20",
+   "party": "RANA CHAND",
+   "description": "parchasing vegi",
+   "debit": 0,
+   "credit": 3400.0
+  },
+  {
+   "date": "2026-11-20",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-20",
+   "party": "K&NS",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 86000.0
+  },
+  {
+   "date": "2026-11-20",
+   "party": "SUBROSO",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 42000.0
+  },
+  {
+   "date": "2026-11-20",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 13940.0
+  },
+  {
+   "date": "2026-11-20",
+   "party": "K&NS",
+   "description": "paid",
+   "debit": 86518.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-20",
+   "party": "SUBROSO",
+   "description": "paid",
+   "debit": 42000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-20",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 20740.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-19",
+   "party": "DIAMOND CHEESE",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 39170.0
+  },
+  {
+   "date": "2026-11-12",
+   "party": "DIAMOND CHEESE",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 87940.0
+  },
+  {
+   "date": "2026-11-07",
+   "party": "DIAMOND CHEESE",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 87150.0
+  },
+  {
+   "date": "2026-11-13",
+   "party": "K&NS",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 86000.0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "K&NS",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 78000.0
+  },
+  {
+   "date": "2026-11-02",
+   "party": "RASHEED",
+   "description": "parchasing 4.5  beef",
+   "debit": 0,
+   "credit": 6075.0
+  },
+  {
+   "date": "2026-11-04",
+   "party": "RASHEED",
+   "description": "parchasing   beef",
+   "debit": 0,
+   "credit": 105600.0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "RASHEED",
+   "description": "parchasing   muton 1.9",
+   "debit": 0,
+   "credit": 4370.0
+  },
+  {
+   "date": "2026-11-07",
+   "party": "RASHEED",
+   "description": "parchasing 2.5 muton",
+   "debit": 0,
+   "credit": 5750.0
+  },
+  {
+   "date": "2026-11-12",
+   "party": "RASHEED",
+   "description": "5.5 beef@4.5 muton",
+   "debit": 0,
+   "credit": 17775.0
+  },
+  {
+   "date": "2026-11-20",
+   "party": "SANAULLAH",
+   "description": "Dage bill#221694",
+   "debit": 19500.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-20",
+   "party": "ALEEM KHAN",
+   "description": "new koila perchasing",
+   "debit": 0,
+   "credit": 194000.0
+  },
+  {
+   "date": "2026-11-20",
+   "party": "ALEEM KHAN",
+   "description": "paid by andleeb sabh cash",
+   "debit": 40000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-10",
+   "party": "royal printer  lahore fahad",
+   "description": "perchasing food bag 3000",
+   "debit": 0,
+   "credit": 21021.0
+  },
+  {
+   "date": "2026-11-18",
+   "party": "royal printer  lahore fahad",
+   "description": "perchasing small pizza box 1200",
+   "debit": 0,
+   "credit": 37219.0
+  },
+  {
+   "date": "2026-11-21",
+   "party": "royal printer  lahore fahad",
+   "description": "paid",
+   "debit": 19219.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-14",
+   "party": "HARIS TRADERS",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 26960.11
+  },
+  {
+   "date": "2026-11-14",
+   "party": "HARIS TRADERS",
+   "description": "parchase",
+   "debit": 0,
+   "credit": 44518.38
+  },
+  {
+   "date": "2026-11-10",
+   "party": "HARIS TRADERS",
+   "description": "parchase",
+   "debit": 0,
+   "credit": 31808.1
+  },
+  {
+   "date": "2026-11-21",
+   "party": "HARIS TRADERS",
+   "description": "parchase",
+   "debit": 0,
+   "credit": 84868.19
+  },
+  {
+   "date": "2026-11-21",
+   "party": "RANA CHAND",
+   "description": "parchase",
+   "debit": 0,
+   "credit": 16431.0
+  },
+  {
+   "date": "2026-11-21",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-21",
+   "party": "RANA ISLAM",
+   "description": "parchase",
+   "debit": 0,
+   "credit": 19240.0
+  },
+  {
+   "date": "2026-11-21",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 13940.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-21",
+   "party": "HARIS TRADERS",
+   "description": "paid",
+   "debit": 78080.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-01",
+   "party": "RANA CHAND",
+   "description": "parchase",
+   "debit": 0,
+   "credit": 6370.0
+  },
+  {
+   "date": "2026-11-02",
+   "party": "RANA CHAND",
+   "description": "parchase",
+   "debit": 0,
+   "credit": 4360.0
+  },
+  {
+   "date": "2026-11-03",
+   "party": "RANA CHAND",
+   "description": "parchase",
+   "debit": 0,
+   "credit": 3500.0
+  },
+  {
+   "date": "2026-11-03",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 3000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-04",
+   "party": "RANA CHAND",
+   "description": "parchase",
+   "debit": 0,
+   "credit": 11720.0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "RANA CHAND",
+   "description": "parchase",
+   "debit": 0,
+   "credit": 6140.0
+  },
+  {
+   "date": "2026-11-07",
+   "party": "RANA CHAND",
+   "description": "parchase",
+   "debit": 0,
+   "credit": 6610.0
+  },
+  {
+   "date": "2026-11-08",
+   "party": "RANA CHAND",
+   "description": "parchase",
+   "debit": 0,
+   "credit": 5190.0
+  },
+  {
+   "date": "2026-11-09",
+   "party": "RANA CHAND",
+   "description": "parchase",
+   "debit": 0,
+   "credit": 4070.0
+  },
+  {
+   "date": "2026-11-09",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-12",
+   "party": "RANA CHAND",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 4370.0
+  },
+  {
+   "date": "2026-11-15",
+   "party": "RANA CHAND",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 3210.0
+  },
+  {
+   "date": "2026-11-16",
+   "party": "RANA CHAND",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 5180.0
+  },
+  {
+   "date": "2026-11-17",
+   "party": "RANA CHAND",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 5760.0
+  },
+  {
+   "date": "2026-11-17",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-19",
+   "party": "RANA CHAND",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 4750.0
+  },
+  {
+   "date": "2026-11-09",
+   "party": "RASHEED",
+   "description": "paid",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-05",
+   "party": "RANA CHAND",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 1650.0
+  },
+  {
+   "date": "2026-11-11",
+   "party": "RANA CHAND",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 3180.0
+  },
+  {
+   "date": "2026-11-10",
+   "party": "RANA CHAND",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 6849.0
+  },
+  {
+   "date": "2026-11-18",
+   "party": "RANA CHAND",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 2930.0
+  },
+  {
+   "date": "2026-11-14",
+   "party": "RANA CHAND",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 3830.0
+  },
+  {
+   "date": "2026-11-09",
+   "party": "RASHEED",
+   "description": "parchasing 5.25 muton",
+   "debit": 0,
+   "credit": 12075.0
+  },
+  {
+   "date": "2026-11-22",
+   "party": "RANA ISLAM",
+   "description": "pachasing",
+   "debit": 0,
+   "credit": 12190.0
+  },
+  {
+   "date": "2026-11-22",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 19240.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-22",
+   "party": "QASAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 22000.0
+  },
+  {
+   "date": "2026-11-02",
+   "party": "QASAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 38000.0
+  },
+  {
+   "date": "2026-11-05",
+   "party": "QASAM",
+   "description": "paid",
+   "debit": 40000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-01",
+   "party": "QASAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 49800.0
+  },
+  {
+   "date": "2026-11-07",
+   "party": "QASAM",
+   "description": "paid",
+   "debit": 35000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-03",
+   "party": "QASAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 31400.0
+  },
+  {
+   "date": "2026-11-09",
+   "party": "QASAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 25000.0
+  },
+  {
+   "date": "2026-11-10",
+   "party": "QASAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 33500.0
+  },
+  {
+   "date": "2026-11-17",
+   "party": "QASAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 8700.0
+  },
+  {
+   "date": "2026-11-18",
+   "party": "QASAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 23000.0
+  },
+  {
+   "date": "2026-11-21",
+   "party": "QASAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 22000.0
+  },
+  {
+   "date": "2026-11-13",
+   "party": "QASAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 33500.0
+  },
+  {
+   "date": "2026-11-14",
+   "party": "QASAM",
+   "description": "diffrence",
+   "debit": 0,
+   "credit": 2300.0
+  },
+  {
+   "date": "2026-11-22",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 3000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-22",
+   "party": "QASAM",
+   "description": "paid",
+   "debit": 30000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-23",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 12190.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-23",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 13680.0
+  },
+  {
+   "date": "2026-11-23",
+   "party": "DIAMOND CHEESE",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 35300.0
+  },
+  {
+   "date": "2026-11-23",
+   "party": "RANA CHAND",
+   "description": "PAID",
+   "debit": 3000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-23",
+   "party": "SUBHAN",
+   "description": "PAID",
+   "debit": 28100.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-23",
+   "party": "SUBHAN",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 78100.0
+  },
+  {
+   "date": "2026-11-23",
+   "party": "DIAMOND CHEESE",
+   "description": "PAID",
+   "debit": 39170.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-24",
+   "party": "ALEEM KHAN",
+   "description": "PAID",
+   "debit": 54500.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-24",
+   "party": "RANA CHAND",
+   "description": "PAID",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-24",
+   "party": "N EXP",
+   "description": "fish perchasing",
+   "debit": 15500.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-24",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 23230.0
+  },
+  {
+   "date": "2026-11-24",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 13680.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-22",
+   "party": "RANA CHAND",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 2610.0
+  },
+  {
+   "date": "2026-11-23",
+   "party": "RANA CHAND",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 2900.0
+  },
+  {
+   "date": "2026-11-24",
+   "party": "RANA CHAND",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 4650.0
+  },
+  {
+   "date": "2026-11-13",
+   "party": "RANA CHAND",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-03",
+   "party": "RANA CHAND",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 3500.0
+  },
+  {
+   "date": "2026-11-25",
+   "party": "BHAI ASHFAQ",
+   "description": "paid",
+   "debit": 100000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-25",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 3000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-25",
+   "party": "HAJI MANZOOR",
+   "description": "paid",
+   "debit": 70000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-25",
+   "party": "HAJI MANZOOR",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 57900.0
+  },
+  {
+   "date": "2026-10-31",
+   "party": "arsalan delivery",
+   "description": "perchasing",
+   "debit": 11850.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-25",
+   "party": "arsalan delivery",
+   "description": "recived",
+   "debit": 0,
+   "credit": 6000.0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "PEPSI WARICH",
+   "description": "paid",
+   "debit": 65200.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "PEPSI WARICH",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 81000.0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "QASAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 25000.0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "QASAM",
+   "description": "paid",
+   "debit": 30000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "N EXP",
+   "description": "rice i gatuu",
+   "debit": 9500.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "RANA CHAND",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 6030.0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "RASHEED",
+   "description": "mutton 7.5 kilo/2600/kg 3kg beef",
+   "debit": 0,
+   "credit": 23550.0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "RASHEED",
+   "description": "paid",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "N EXP",
+   "description": "m package company",
+   "debit": 800.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "MUBEEN",
+   "description": "paid",
+   "debit": 4000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 23470.0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 23230.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 14540.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "N EXP",
+   "description": "sargodha petrol exp andleed",
+   "debit": 2000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "BHAI ASHFAQ",
+   "description": "rahoo 56 pic92 kg fc 67.5 kg",
+   "debit": 0,
+   "credit": 46460.0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "MUBEEN",
+   "description": "food bill",
+   "debit": 0,
+   "credit": 1650.0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "N EXP",
+   "description": "kala rahoo fish 10 kg",
+   "debit": 6600.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 24160.0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 23470.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "N EXP",
+   "description": "oil mezan @ mayo cash sgd",
+   "debit": 23450.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "K&NS",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 97000.0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "K&NS",
+   "description": "paid",
+   "debit": 97000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "SUBROSO",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 42000.0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "SUBROSO",
+   "description": "paid",
+   "debit": 42000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-28",
+   "party": "RANA CHAND",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 2060.0
+  },
+  {
+   "date": "2026-11-28",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-28",
+   "party": "RASHEED",
+   "description": "mutton11 .750kg beef 2.6kg",
+   "debit": 0,
+   "credit": 34060.0
+  },
+  {
+   "date": "2026-11-28",
+   "party": "HARIS TRADERS",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 127904.0
+  },
+  {
+   "date": "2026-11-28",
+   "party": "HARIS TRADERS",
+   "description": "paid",
+   "debit": 84868.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-28",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 16000.0
+  },
+  {
+   "date": "2026-11-28",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 24160.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-28",
+   "party": "RASHEED",
+   "description": "paid",
+   "debit": 20000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "RANA CHAND",
+   "description": "parchase",
+   "debit": 0,
+   "credit": 4620.0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-28",
+   "party": "royal printer  lahore fahad",
+   "description": "butter paper 6000",
+   "debit": 0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-29",
+   "party": "royal printer  lahore fahad",
+   "description": "paid",
+   "debit": 18000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-28",
+   "party": "shopper bag sagheer fasalabad",
+   "description": "s10kg  m=l  30 kg",
+   "debit": 0,
+   "credit": 27000.0
+  },
+  {
+   "date": "2026-11-29",
+   "party": "shopper bag sagheer fasalabad",
+   "description": "paid",
+   "debit": 27000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-26",
+   "party": "DIAMOND CHEESE",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 39170.0
+  },
+  {
+   "date": "2026-11-08",
+   "party": "HAJI MANZOOR",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 86100.0
+  },
+  {
+   "date": "2026-11-10",
+   "party": "PEPSI WARICH",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 65000.0
+  },
+  {
+   "date": "2026-11-06",
+   "party": "SUBROSO",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 41600.0
+  },
+  {
+   "date": "2026-11-13",
+   "party": "SUBROSO",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 41600.0
+  },
+  {
+   "date": "2026-11-29",
+   "party": "RANA ISLAM",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 18890.0
+  },
+  {
+   "date": "2026-11-29",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 16000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-29",
+   "party": "RANA CHAND",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 6700.0
+  },
+  {
+   "date": "2026-11-29",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-29",
+   "party": "RASHEED",
+   "description": "paid",
+   "debit": 20000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-29",
+   "party": "N EXP",
+   "description": "stikere  flex meet counter",
+   "debit": 8000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-17",
+   "party": "ADEEL ANSARI",
+   "description": "parchasing / masalajaat",
+   "debit": 0,
+   "credit": 95325.0
+  },
+  {
+   "date": "2026-11-27",
+   "party": "ADEEL ANSARI",
+   "description": "parchasing / masalajaat",
+   "debit": 0,
+   "credit": 24076.0
+  },
+  {
+   "date": "2026-11-20",
+   "party": "RANA ISLAM",
+   "description": "parchasing faraq k liaa intery",
+   "debit": 0,
+   "credit": 41116.0
+  },
+  {
+   "date": "2026-11-21",
+   "party": "SAFDAR",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 5700.0
+  },
+  {
+   "date": "2026-11-30",
+   "party": "RASHEED",
+   "description": "beef 5kg",
+   "debit": 0,
+   "credit": 6750.0
+  },
+  {
+   "date": "2026-11-30",
+   "party": "RASHEED",
+   "description": "adjestment",
+   "debit": 0,
+   "credit": 18905.0
+  },
+  {
+   "date": "2026-11-30",
+   "party": "RASHEED",
+   "description": "paid",
+   "debit": 10000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-30",
+   "party": "RANA ISLAM",
+   "description": "purchasing",
+   "debit": 0,
+   "credit": 11320.0
+  },
+  {
+   "date": "2026-11-30",
+   "party": "ADEEL ANSARI",
+   "description": "purchasing",
+   "debit": 0,
+   "credit": 3200.0
+  },
+  {
+   "date": "2026-11-30",
+   "party": "RANA CHAND",
+   "description": "purchasing",
+   "debit": 0,
+   "credit": 3660.0
+  },
+  {
+   "date": "2026-11-30",
+   "party": "RANA CHAND",
+   "description": "paid",
+   "debit": 5000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-30",
+   "party": "RANA CHAND",
+   "description": "adjestment",
+   "debit": 0,
+   "credit": 90.0
+  },
+  {
+   "date": "2026-12-13",
+   "party": "Amir shazad",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 13050.0
+  },
+  {
+   "date": "2026-12-29",
+   "party": "DIAMOND CHEESE",
+   "description": "parchasing",
+   "debit": 0,
+   "credit": 39950.0
+  },
+  {
+   "date": "2026-11-30",
+   "party": "SANAULLAH",
+   "description": "adjestment",
+   "debit": 0,
+   "credit": 17960.0
+  },
+  {
+   "date": "2026-11-30",
+   "party": "RANA ZAFAR",
+   "description": "parchasing 2 gatuu",
+   "debit": 0,
+   "credit": 6000.0
+  },
+  {
+   "date": "2026-11-30",
+   "party": "DIAMOND CHEESE",
+   "description": "paid",
+   "debit": 100000.0,
+   "credit": 0
+  },
+  {
+   "date": "2026-11-30",
+   "party": "RANA ISLAM",
+   "description": "paid",
+   "debit": 18890.0,
+   "credit": 0
+  }
+ ]
+}
