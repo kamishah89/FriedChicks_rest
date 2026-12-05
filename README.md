@@ -12,7 +12,7 @@ is reproduced and recalculated live from the database.
 | `DASHBOARD` | **Dashboard** (`/`) | KPI cards, payment-channel mix, expense categories, receivables/payables book, working-capital coverage, daily sales-vs-expense chart |
 | `DAILY CLOSING DATA` | **Daily Closing** (`/closing`) | Daily closing ledger + edit form for every column (Computer Sale → Expected Closing Cash → Extra/Short) |
 | `NOTE COUNT` | **Note Count calculator** | PKR 10 / 50 / 100 / 500 / 1,000 / 5,000 denomination counter that feeds the day's physical cash |
-| `Staff Attendance` | **Staff & Payroll** (`/staff`) | Attendance matrix (Present = 1 day, Half Day = 0.5, Absent = 0) producing the daily salary line on the closing sheet |
+| `Staff Attendance` | **Staff & Payroll** (`/staff`) | Attendance matrix (Present = 1 day, Half Day = 0.5, Absent = 0) producing the daily salary line on the closing sheet; salary changes apply from the selected month onward |
 | `Customers` / `Customer Transactions` | **Customers** (`/customers`) | Credit ledger with live balances, credit sales, receipts and account management |
 | `Customer Statement` | **Customer Statement** (`/customers/:name/statement`) | Printable statement with running balance and totals |
 | `VENDOR` / `VENDOR Transactions` | **Vendors** (`/vendors`) | Supplier book by category with purchases, payments and live payables |
@@ -68,10 +68,13 @@ This installs React, Tailwind, Vite, the Supabase client and the Vercel types.
 2. In the sidebar choose **SQL Editor ▸ New query**.
 3. Open the file **`supabase/schema.sql`** from this project in VS Code, copy everything
    and paste it into the SQL editor.
-4. Press **Run**. You should see *"Success. No rows returned"* — the nine tables are created:
+4. Press **Run**. You should see *"Success. No rows returned"* — the tables are created:
 
-   `months`, `daily_closing`, `note_counts`, `staff_members`, `staff_attendance`,
+`months`, `daily_closing`, `note_counts`, `staff_members`, `staff_salary_history`, `staff_attendance`,
    `customers`, `customer_transactions`, `vendors`, `vendor_transactions`
+
+If your database is already set up, run the updated `supabase/schema.sql` again to add
+`staff_salary_history`; the statements are safe to rerun and do not clear your data.
 
    > The tables are created **without Row Level Security** on purpose: the browser never
    > talks to Supabase directly, every read/write goes through the `/api` functions using
@@ -113,6 +116,7 @@ cleared existing rows
   daily_closing: 30 rows
   note_counts: 30 rows
   staff_members: 28 rows
+  staff_salary_history: 28 rows
   staff_attendance: 832 rows
   customers: 76 rows
   customer_transactions: 156 rows

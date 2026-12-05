@@ -12,8 +12,7 @@ import {
   Search,
 } from 'lucide-react';
 import { api } from '../lib/api';
-import { PKR, num, fmtDateShort, monthEndDate } from '../lib/format';
-import { useMonths } from '../contexts/MonthContext';
+import { PKR, num, fmtDateShort, todayDate } from '../lib/format';
 import {
   Card,
   CardHeader,
@@ -398,8 +397,7 @@ function TxModal({
   onClose: () => void;
   onSaved: () => void;
 }) {
-  const { active } = useMonths();
-  const [date, setDate] = useState(monthEndDate(active));
+  const [date, setDate] = useState(todayDate());
   const [amount, setAmount] = useState(0);
   const [description, setDescription] = useState('');
   const [err, setErr] = useState('');
@@ -407,12 +405,12 @@ function TxModal({
 
   useEffect(() => {
     if (open) {
-      setDate(monthEndDate(active));
+      setDate(todayDate());
       setAmount(0);
       setDescription(kind === 'purchase' ? 'Purchasing' : 'paid');
       setErr('');
     }
-  }, [open, kind, active]);
+  }, [open, kind]);
 
   const submit = async () => {
     if (!vendor) return;

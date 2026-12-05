@@ -36,7 +36,7 @@ async function insertChunked(table, rows, chunk = 200) {
 }
 
 async function wipe() {
-  for (const t of ['staff_attendance', 'staff_members', 'daily_closing', 'note_counts',
+  for (const t of ['staff_salary_history', 'staff_attendance', 'staff_members', 'daily_closing', 'note_counts',
                    'customer_transactions', 'customers', 'vendor_transactions', 'vendors', 'months']) {
     await supabase.from(t).delete().neq('id', -1);
   }
@@ -76,7 +76,10 @@ async function main() {
   await insertChunked('staff_members', seed.staff.map((s) => ({
     name: s.name, salary: s.salary, role: ROLES[s.name] || 'Staff',
   })));
-  const { data: staffRows } = await supabase.from('staff_members').select('id,name');
+  const { data: staffRows } = await supabase.from('staff_members').select('id,name,salary');
+  await insertChunked('staff_salary_history', staffRows.map((s) => ({
+    staff_id: s.id, effective_month: '0000-01', salary: s.salary,
+  })));
   const idByName = new Map(staffRows.map((s) => [s.name, s.id]));
 
   await insertChunked('staff_attendance', seed.attendance.map((a) => ({

@@ -25,7 +25,7 @@ export default function Staff() {
   const [busyCell, setBusyCell] = useState('');
   const [salaryDraft, setSalaryDraft] = useState<Record<number, number>>({});
   const [modal, setModal] = useState<{ open: boolean; staff?: any }>({ open: false });
-  const { active, activeMonth, isClosed, hasClosedPeriod, loading: monthsLoading } = useMonths();
+  const { active, activeMonth, isClosed, loading: monthsLoading } = useMonths();
 
   const load = useCallback(async () => {
     if (!active) {
@@ -91,7 +91,7 @@ export default function Staff() {
     const current = data?.staff?.find((s: any) => s.id === id);
     if (!current || Number(current.salary) === Number(value)) return;
     try {
-      await api.put('/api/staff', { id, salary: value });
+      await api.put('/api/staff', { id, salary: value, effective_month: active });
       await load();
     } catch (e: any) {
       setError(e.message || 'Could not update the salary');
@@ -192,7 +192,7 @@ export default function Staff() {
                       <input
                         type="number"
                         value={salaryDraft[s.id] ?? s.salary}
-                        disabled={isClosed || hasClosedPeriod}
+                        disabled={isClosed}
                         onChange={(e) =>
                           setSalaryDraft((p) => ({ ...p, [s.id]: Number(e.target.value) || 0 }))
                         }
@@ -201,7 +201,7 @@ export default function Staff() {
                       />
                       <button
                         onClick={() => saveSalary(s.id)}
-                        disabled={isClosed || hasClosedPeriod}
+                        disabled={isClosed}
                         className="rounded p-1 text-bone-600 transition hover:text-fried-400 disabled:opacity-40"
                         title="Save salary"
                       >
@@ -303,17 +303,18 @@ export default function Staff() {
           <span className="ml-auto flex items-center gap-1.5 text-bone-600">
             <RotateCcw size={11} /> Click a day header to mark everyone present
           </span>
-          {hasClosedPeriod ? (
-            <span className="flex items-center gap-1.5 text-bone-600">
-              <Lock size={11} /> Wage rates are locked while a period is closed
-            </span>
-          ) : null}
+          <span className="text-bone-600">
+            Salary changes apply from {activeMonth?.label || 'the selected month'} onward; previous months keep
+            their rate.
+          </span>
         </div>
       </Card>
 
       <EmployeeModal
         open={modal.open}
         staff={modal.staff}
+        effectiveMonth={active}
+        isClosed={isClosed}
         onClose={() => setModal({ open: false })}
         onSaved={() => {
           setModal({ open: false });
@@ -336,11 +337,15 @@ function Mini({ label, value, accent }: { label: string; value: string; accent?:
 function EmployeeModal({
   open,
   staff,
+  effectiveMonth,
+  isClosed,
   onClose,
   onSaved,
 }: {
   open: boolean;
   staff?: any;
+  effectiveMonth: string;
+  isClosed: boolean;
   onClose: () => void;
   onSaved: () => void;
 }) {
@@ -367,7 +372,12 @@ function EmployeeModal({
     setBusy(true);
     try {
       if (staff) {
-        await api.put('/api/staff', { id: staff.id, name, salary, role });
+        const updates: Record<string, unknown> = { id: staff.id, name, role };
+        if (!isClosed) {
+          updates.salary = salary;
+          updates.effective_month = effectiveMonth;
+        }
+        await api.put('/api/staff', updates);
       } else {
         await api.post('/api/staff', { name, salary, role });
       }
@@ -402,7 +412,7 @@ function EmployeeModal({
         </Field>
         <div className="grid grid-cols-2 gap-3">
           <Field label="Daily salary (PKR)">
-            <NumberInput value={salary} onChange={setSalary} step={50} />
+            <NumberInput value={salary} onChange={setSalary} step={50} disabled={!!staff && isClosed} />
           </Field>
           <Field label="Role">
             <Select

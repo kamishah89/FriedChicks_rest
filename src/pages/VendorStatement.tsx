@@ -1,15 +1,18 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { Printer, ArrowLeft, Drumstick, Store } from 'lucide-react';
+import { Printer, ArrowLeft, Drumstick, Store, Pencil, Trash2 } from 'lucide-react';
 import { api } from '../lib/api';
 import { PKR, num, fmtDate } from '../lib/format';
 import { Button, Spinner, ErrorBanner } from '../components/ui';
+import { TransactionEditor, type LedgerTransaction } from '../components/TransactionEditor';
 
 export default function VendorStatement() {
   const { name = '' } = useParams();
   const [data, setData] = useState<any>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
+  const [actionError, setActionError] = useState('');
+  const [selectedTransaction, setSelectedTransaction] = useState<LedgerTransaction | null>(null);
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -23,6 +26,17 @@ export default function VendorStatement() {
       setLoading(false);
     }
   }, [name]);
+
+  const removeTransaction = async (transaction: LedgerTransaction) => {
+    if (!window.confirm(`Delete this transaction dated ${fmtDate(transaction.date)}?`)) return;
+    setActionError('');
+    try {
+      await api.del('/api/vendor-transactions', { id: transaction.id });
+      await load();
+    } catch (e: unknown) {
+      setActionError(e instanceof Error ? e.message : 'Could not delete the transaction');
+    }
+  };
 
   useEffect(() => {
     load();
@@ -68,6 +82,7 @@ export default function VendorStatement() {
           <Printer size={13} /> Print statement
         </Button>
       </div>
+      {actionError ? <ErrorBanner message={actionError} /> : null}
 
       <div className="print-area rounded-2xl border border-coal-750/70 bg-coal-900/70 p-6 sm:p-8">
         <div className="flex flex-wrap items-start justify-between gap-4 border-b border-coal-750 pb-5">
@@ -125,12 +140,13 @@ export default function VendorStatement() {
                 <th className="px-3 py-2.5 text-right font-medium">Debit (+)</th>
                 <th className="px-3 py-2.5 text-right font-medium">Credit (−)</th>
                 <th className="px-3 py-2.5 text-right font-medium">Running balance</th>
+                <th className="no-print px-3 py-2.5 text-right font-medium">Actions</th>
               </tr>
             </thead>
             <tbody>
               {data.lines.length === 0 ? (
                 <tr>
-                  <td colSpan={5} className="py-8 text-center text-bone-500">
+                  <td colSpan={6} className="py-8 text-center text-bone-500">
                     No transactions recorded for this vendor.
                   </td>
                 </tr>
@@ -148,6 +164,26 @@ export default function VendorStatement() {
                     <td className="num px-3 py-2.5 text-right font-medium text-bone-100">
                       {num(l.running_balance)}
                     </td>
+                    <td className="no-print px-3 py-2.5">
+                      <div className="flex items-center justify-end gap-1">
+                        <button
+                          onClick={() => setSelectedTransaction(l)}
+                          title="Edit transaction"
+                          aria-label="Edit transaction"
+                          className="rounded-lg border border-coal-750 p-1.5 text-bone-400 transition hover:text-fried-400"
+                        >
+                          <Pencil size={13} />
+                        </button>
+                        <button
+                          onClick={() => removeTransaction(l)}
+                          title="Delete transaction"
+                          aria-label="Delete transaction"
+                          className="rounded-lg border border-coal-750 p-1.5 text-bone-400 transition hover:border-ember-500/50 hover:text-ember-400"
+                        >
+                          <Trash2 size={13} />
+                        </button>
+                      </div>
+                    </td>
                   </tr>
                 ))
               )}
@@ -160,6 +196,7 @@ export default function VendorStatement() {
                 <td className="num px-3 py-3 text-right text-jade-400">{num(t.debit)}</td>
                 <td className="num px-3 py-3 text-right text-bone-100">{num(t.credit)}</td>
                 <td className="num px-3 py-3 text-right font-semibold text-fried-400">{num(t.balance)}</td>
+                <td className="no-print" />
               </tr>
             </tfoot>
           </table>
@@ -169,6 +206,20 @@ export default function VendorStatement() {
           Fried-Chicks · Fast Food &amp; Family Restaurant · Kot Momin
         </p>
       </div>
+      {selectedTransaction ? (
+        <TransactionEditor
+          key={selectedTransaction.id}
+          type="vendor"
+          party={p.name || name}
+          transaction={selectedTransaction}
+          onClose={() => setSelectedTransaction(null)}
+          onSaved={async () => {
+            setSelectedTransaction(null);
+            setActionError('');
+            await load();
+          }}
+        />
+      ) : null}
     </div>
   );
 }

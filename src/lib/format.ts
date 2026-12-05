@@ -53,3 +53,8 @@ export const monthEndDate = (m?: string | null) => {
   const d = new Date(Date.UTC(y, mo, 0));
   return d.toISOString().slice(0, 10);
 };
+
+export const todayDate = () => {
+  const now = new Date();
+  return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+};

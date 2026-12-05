@@ -78,6 +78,16 @@ create table if not exists staff_members (
   created_at timestamptz default now()
 );
 
+create table if not exists staff_salary_history (
+  id              serial primary key,
+  staff_id        integer     not null references staff_members (id) on delete cascade,
+  effective_month text        not null,
+  salary          numeric     not null default 0,
+  created_at      timestamptz default now(),
+  unique (staff_id, effective_month),
+  check (effective_month ~ '^[0-9]{4}-(0[1-9]|1[0-2])$')
+);
+
 create table if not exists staff_attendance (
   id         serial primary key,
   staff_id   integer     not null references staff_members (id) on delete cascade,

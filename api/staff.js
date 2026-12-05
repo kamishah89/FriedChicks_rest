@@ -1,5 +1,5 @@
 import supabase from './db-client.js';
-import { loadAll, attendanceFactor, monthDays, monthOf, monthClosed } from '../lib/server/calc.js';
+import { loadAll, attendanceFactor, monthDays, monthOf, monthClosed, salaryForMonth } from '../lib/server/calc.js';
 
 export default async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -11,6 +11,7 @@ export default async function handler(req, res) {
     if (req.method === 'GET') {
       const data = await loadAll(supabase);
       const month = req.query.month && req.query.month !== 'all' ? req.query.month : null;
+      const currentMonth = new Date().toISOString().slice(0, 7);
       const marked = Array.from(new Set(data.attendance.map((a) => a.work_date))).sort();
       const days = month ? monthDays(month) : marked;
       const scoped = month ? data.attendance.filter((a) => monthOf(a.work_date) === month) : data.attendance;
@@ -18,12 +19,16 @@ export default async function handler(req, res) {
       for (const a of scoped) map.set(`${a.staff_id}|${a.work_date}`, a.status);
       const staff = data.staff.map((s) => {
         const own = scoped.filter((a) => a.staff_id === s.id);
-        const payroll = own.reduce((sum, a) => sum + Number(s.salary) * attendanceFactor(a.status), 0);
+        const payroll = own.reduce((sum, a) => {
+          const salary = salaryForMonth(data.salaryHistory, s.id, monthOf(a.work_date), s.salary);
+          return sum + salary * attendanceFactor(a.status);
+        }, 0);
         const present = own.filter((a) => attendanceFactor(a.status) === 1).length;
         const half = own.filter((a) => attendanceFactor(a.status) === 0.5).length;
         const marked = own.filter((a) => String(a.status || '').trim() !== '').length;
         return {
           ...s,
+          salary: salaryForMonth(data.salaryHistory, s.id, month || currentMonth, s.salary),
           payroll,
           present_days: present,
           half_days: half,
@@ -35,7 +40,8 @@ export default async function handler(req, res) {
         date: d,
         amount: staff.reduce((sum, s) => {
           const st = map.get(`${s.id}|${d}`);
-          return sum + Number(s.salary) * attendanceFactor(st);
+          const salary = salaryForMonth(data.salaryHistory, s.id, monthOf(d), s.salary);
+          return sum + salary * attendanceFactor(st);
         }, 0),
       }));
       return res.status(200).json({
@@ -67,6 +73,12 @@ export default async function handler(req, res) {
         .single();
       if (error) throw error;
 
+      const { error: salaryError } = await supabase.from('staff_salary_history').upsert(
+        { staff_id: data.id, effective_month: '0000-01', salary: Number(salary) || 0 },
+        { onConflict: 'staff_id,effective_month' },
+      );
+      if (salaryError) throw salaryError;
+
       // A new employee gets an attendance slot for every day of the periods
       // that are still open — no manual day-by-day adding.
       const { data: openMonths } = await supabase.from('months').select('month').eq('status', 'open');
@@ -87,7 +99,7 @@ export default async function handler(req, res) {
     }
 
     if (req.method === 'PUT') {
-      const { id, staff_id, work_date, status, name, salary, role, all } = req.body || {};
+      const { id, staff_id, work_date, status, name, salary, role, all, effective_month } = req.body || {};
       if ((staff_id || all) && work_date) {
         if (await monthClosed(supabase, monthOf(work_date))) {
           return res.status(403).json({ error: 'This period is closed. Reopen it before editing.' });
@@ -143,21 +155,54 @@ export default async function handler(req, res) {
       if (!id) return res.status(400).json({ error: 'id is required' });
       const patch = {};
       if (name !== undefined) patch.name = String(name).trim();
-      if (salary !== undefined) patch.salary = Number(salary) || 0;
       if (role !== undefined) patch.role = role;
-      // A closed period must stay immutable, and its payroll is derived from
-      // the wage rate — so wage changes are locked while any period is closed.
       if (salary !== undefined) {
-        const { data: closed } = await supabase
-          .from('months')
-          .select('month,label')
-          .eq('status', 'closed')
-          .limit(1);
-        if (closed && closed.length) {
-          return res.status(403).json({
-            error: `The wage rate is locked while ${closed[0].label} is closed. Reopen it to change the rate.`,
-          });
+        const now = new Date();
+        const currentMonth = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}`;
+        const salaryMonth = effective_month || currentMonth;
+        if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(salaryMonth)) {
+          return res.status(400).json({ error: 'A valid effective month is required' });
         }
+        if (await monthClosed(supabase, salaryMonth)) {
+          return res.status(403).json({ error: 'That month is closed. Reopen it before changing the salary.' });
+        }
+
+        const { data: current, error: currentError } = await supabase
+          .from('staff_members')
+          .select('salary')
+          .eq('id', id)
+          .maybeSingle();
+        if (currentError) throw currentError;
+        if (!current) return res.status(404).json({ error: 'Employee not found' });
+
+        const { data: salaryRows, error: historyError } = await supabase
+          .from('staff_salary_history')
+          .select('id')
+          .eq('staff_id', id)
+          .limit(1);
+        if (historyError) throw historyError;
+        if (!salaryRows?.length) {
+          const { error: baselineError } = await supabase.from('staff_salary_history').upsert(
+            { staff_id: id, effective_month: '0000-01', salary: Number(current.salary) || 0 },
+            { onConflict: 'staff_id,effective_month' },
+          );
+          if (baselineError) throw baselineError;
+        }
+
+        const { error: rateError } = await supabase.from('staff_salary_history').upsert(
+          { staff_id: id, effective_month: salaryMonth, salary: Number(salary) || 0 },
+          { onConflict: 'staff_id,effective_month' },
+        );
+        if (rateError) throw rateError;
+
+        const { error: futureError } = await supabase
+          .from('staff_salary_history')
+          .delete()
+          .eq('staff_id', id)
+          .gt('effective_month', salaryMonth);
+        if (futureError) throw futureError;
+
+        patch.salary = Number(salary) || 0;
       }
       const { data, error } = await supabase
         .from('staff_members')
