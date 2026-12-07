@@ -140,6 +140,8 @@ create table if not exists vendor_transactions (
   description text,
   debit       numeric     default 0,              -- payment made (+)
   credit      numeric     default 0,              -- purchase on credit (-)
+  is_bill     boolean     not null default false,
+  bill_number text,
   created_at  timestamptz default now()
 );
 

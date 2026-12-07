@@ -1,10 +1,11 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { Printer, ArrowLeft, Drumstick, Store, Pencil, Trash2 } from 'lucide-react';
+import { Printer, ArrowLeft, Drumstick, Store, Pencil, Trash2, Plus } from 'lucide-react';
 import { api } from '../lib/api';
 import { PKR, num, fmtDate } from '../lib/format';
 import { Button, Spinner, ErrorBanner } from '../components/ui';
 import { TransactionEditor, type LedgerTransaction } from '../components/TransactionEditor';
+import { NewPartyTransaction } from '../components/NewPartyTransaction';
 
 export default function VendorStatement() {
   const { name = '' } = useParams();
@@ -13,6 +14,7 @@ export default function VendorStatement() {
   const [error, setError] = useState('');
   const [actionError, setActionError] = useState('');
   const [selectedTransaction, setSelectedTransaction] = useState<LedgerTransaction | null>(null);
+  const [newTransactionOpen, setNewTransactionOpen] = useState(false);
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -78,9 +80,14 @@ export default function VendorStatement() {
         >
           <ArrowLeft size={13} /> Back to vendor ledger
         </Link>
-        <Button size="sm" onClick={() => window.print()}>
-          <Printer size={13} /> Print statement
-        </Button>
+        <div className="flex items-center gap-2">
+          <Button size="sm" onClick={() => setNewTransactionOpen(true)}>
+            <Plus size={13} /> New transaction
+          </Button>
+          <Button size="sm" variant="outline" onClick={() => window.print()}>
+            <Printer size={13} /> Print statement
+          </Button>
+        </div>
       </div>
       {actionError ? <ErrorBanner message={actionError} /> : null}
 
@@ -154,7 +161,12 @@ export default function VendorStatement() {
                 data.lines.map((l: any) => (
                   <tr key={l.id} className="border-b border-coal-850/70">
                     <td className="py-2.5 pr-3 text-bone-300">{fmtDate(l.date)}</td>
-                    <td className="px-3 py-2.5 text-bone-200">{l.description || '—'}</td>
+                    <td className="px-3 py-2.5 text-bone-200">
+                      {l.description || '—'}
+                      {l.is_bill ? (
+                        <span className="ml-2 text-[10px] text-sky-300">Bill {l.bill_number}</span>
+                      ) : null}
+                    </td>
                     <td className="num px-3 py-2.5 text-right text-jade-400">
                       {l.debit ? num(l.debit) : ''}
                     </td>
@@ -218,6 +230,14 @@ export default function VendorStatement() {
             setActionError('');
             await load();
           }}
+        />
+      ) : null}
+      {newTransactionOpen ? (
+        <NewPartyTransaction
+          partyType="vendor"
+          initialParty={p.name || name}
+          onClose={() => setNewTransactionOpen(false)}
+          onSaved={load}
         />
       ) : null}
     </div>

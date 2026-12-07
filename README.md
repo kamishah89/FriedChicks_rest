@@ -75,6 +75,8 @@ This installs React, Tailwind, Vite, the Supabase client and the Vercel types.
 
 If your database is already set up, run the updated `supabase/schema.sql` again to add
 `staff_salary_history`; the statements are safe to rerun and do not clear your data.
+To enable bill numbers for vendor payments on an existing database, also run
+`supabase/migrations/20261206_vendor_transaction_bills.sql` in the SQL Editor.
 
    > The tables are created **without Row Level Security** on purpose: the browser never
    > talks to Supabase directly, every read/write goes through the `/api` functions using

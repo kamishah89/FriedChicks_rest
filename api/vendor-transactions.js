@@ -19,7 +19,7 @@ export default async function handler(req, res) {
     }
 
     if (req.method === 'POST') {
-      const { tx_date, party, description, debit, credit } = req.body || {};
+      const { tx_date, party, description, debit, credit, is_bill, bill_number } = req.body || {};
       if (!tx_date || !party) return res.status(400).json({ error: 'date and vendor are required' });
       if (await monthClosed(supabase, monthOf(tx_date))) {
         return res.status(403).json({ error: 'That date falls in a closed period and can no longer be edited.' });
@@ -27,6 +27,10 @@ export default async function handler(req, res) {
       const d = Number(debit) || 0;
       const c = Number(credit) || 0;
       if (!d && !c) return res.status(400).json({ error: 'Enter a purchase or a payment amount' });
+      if (is_bill && d <= 0) return res.status(400).json({ error: 'Only a vendor debit can be marked as a bill' });
+      if (is_bill && !String(bill_number || '').trim()) {
+        return res.status(400).json({ error: 'Bill number is required' });
+      }
       const { data, error } = await supabase
         .from('vendor_transactions')
         .insert({
@@ -35,6 +39,8 @@ export default async function handler(req, res) {
           description: description || '',
           debit: d,
           credit: c,
+          is_bill: Boolean(is_bill),
+          bill_number: is_bill ? String(bill_number).trim() : null,
         })
         .select()
         .single();
@@ -43,16 +49,26 @@ export default async function handler(req, res) {
     }
 
     if (req.method === 'PUT') {
-      const { id, tx_date, party, description, debit, credit } = req.body || {};
+      const { id, tx_date, party, description, debit, credit, is_bill, bill_number } = req.body || {};
       if (!id) return res.status(400).json({ error: 'id is required' });
-      const { data: current } = await supabase
+      const { data: current, error: currentError } = await supabase
         .from('vendor_transactions')
-        .select('tx_date')
+        .select('tx_date,debit,is_bill,bill_number')
         .eq('id', id)
         .maybeSingle();
+      if (currentError) throw currentError;
       if (!current) return res.status(404).json({ error: 'Transaction not found' });
       if (await monthClosed(supabase, monthOf(tx_date || current.tx_date))) {
         return res.status(403).json({ error: 'That date falls in a closed period and can no longer be edited.' });
+      }
+      const nextDebit = debit === undefined ? Number(current.debit) || 0 : Number(debit) || 0;
+      const nextIsBill = is_bill === undefined ? Boolean(current.is_bill) : Boolean(is_bill);
+      const nextBillNumber = bill_number === undefined ? current.bill_number : bill_number;
+      if (nextIsBill && nextDebit <= 0) {
+        return res.status(400).json({ error: 'Only a vendor debit can be marked as a bill' });
+      }
+      if (nextIsBill && !String(nextBillNumber || '').trim()) {
+        return res.status(400).json({ error: 'Bill number is required' });
       }
       const patch = {};
       if (tx_date) patch.tx_date = tx_date;
@@ -60,6 +76,10 @@ export default async function handler(req, res) {
       if (description !== undefined) patch.description = description;
       if (debit !== undefined) patch.debit = Number(debit) || 0;
       if (credit !== undefined) patch.credit = Number(credit) || 0;
+      if (is_bill !== undefined || debit !== undefined || bill_number !== undefined) {
+        patch.is_bill = nextIsBill;
+        patch.bill_number = nextIsBill ? String(nextBillNumber).trim() : null;
+      }
       const { data, error } = await supabase
         .from('vendor_transactions')
         .update(patch)

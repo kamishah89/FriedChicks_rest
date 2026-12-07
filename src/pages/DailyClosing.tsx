@@ -111,7 +111,12 @@ export default function DailyClosing() {
   }, [row, noteRow]);
 
   const cash = useMemo(() => DENOMS.reduce((s, d) => s + (note[d.key] || 0) * d.value, 0), [note]);
-  const cashSale = cash - (form.float_cash || 0) + (form.after_closing || 0);
+  const cashSale =
+    cash -
+    (form.float_cash || 0) +
+    (form.after_closing || 0) +
+    (form.credit_receipts || 0) +
+    (form.advance_received || 0);
   const totalOnline =
     (form.jazz_cash || 0) + (form.easy_paisa || 0) + (form.bank || 0) + (form.card_swipe || 0);
   const salaries = row?.salaries || 0;
@@ -119,11 +124,9 @@ export default function DailyClosing() {
   const expectedClosing =
     cashSale +
     totalOnline +
-    (form.advance_received || 0) +
-    (form.credit_to_customer || 0) +
-    (form.sale_return || 0) +
-    totalExpense +
+    (form.credit_to_customer || 0) -
     (form.credit_receipts || 0) +
+    totalExpense +
     (form.after_12 || 0);
   const variance = (form.computer_sale || 0) - expectedClosing;
 
@@ -424,7 +427,10 @@ export default function DailyClosing() {
             <CardHeader title="Closing Summary" subtitle="Live calculation for the selected day" icon={<Calculator size={15} />} />
             <div className="space-y-0.5">
               <SumRow label="Cash (from note count)" value={PKR(cash)} />
-              <SumRow label="Cash Sale = Cash − Float + After Close" value={PKR(cashSale)} />
+              <SumRow
+                label="Cash Sale = Cash − Float + After Close + Advance + Credit Receipts"
+                value={PKR(cashSale)}
+              />
               <SumRow label="Total Online" value={PKR(totalOnline)} />
               <SumRow label="Salaries (from attendance)" value={PKR(salaries)} />
               <SumRow label="TOTAL EXPANSE" value={PKR(totalExpense)} accent="ember" />

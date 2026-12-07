@@ -10,6 +10,8 @@ export type LedgerTransaction = {
   description?: string | null;
   debit: number;
   credit: number;
+  is_bill?: boolean;
+  bill_number?: string | null;
 };
 
 export function TransactionEditor({
@@ -29,6 +31,8 @@ export function TransactionEditor({
   const [description, setDescription] = useState(transaction.description || '');
   const [debit, setDebit] = useState(Number(transaction.debit) || 0);
   const [credit, setCredit] = useState(Number(transaction.credit) || 0);
+  const [paidAsBill, setPaidAsBill] = useState(Boolean(transaction.is_bill));
+  const [billNumber, setBillNumber] = useState(transaction.bill_number || '');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
 
@@ -41,6 +45,10 @@ export function TransactionEditor({
       setError('Enter a debit or credit amount greater than zero');
       return;
     }
+    if (type === 'vendor' && paidAsBill && (!debit || !billNumber.trim())) {
+      setError('A vendor bill requires a debit amount and bill number');
+      return;
+    }
 
     setBusy(true);
     try {
@@ -51,6 +59,12 @@ export function TransactionEditor({
         description,
         debit,
         credit,
+        ...(type === 'vendor'
+          ? {
+              is_bill: paidAsBill,
+              bill_number: paidAsBill ? billNumber.trim() : null,
+            }
+          : {}),
       });
       await onSaved();
       onClose();
@@ -93,6 +107,24 @@ export function TransactionEditor({
             <NumberInput value={credit} onChange={setCredit} min={0} />
           </Field>
         </div>
+        {type === 'vendor' && (debit > 0 || paidAsBill) ? (
+          <>
+            <label className="flex items-center gap-2 text-xs text-bone-400">
+              <input
+                type="checkbox"
+                checked={paidAsBill}
+                onChange={(e) => setPaidAsBill(e.target.checked)}
+                className="h-4 w-4 accent-[var(--color-fried-500)]"
+              />
+              Paid as bill
+            </label>
+            {paidAsBill ? (
+              <Field label="Bill number">
+                <TextInput value={billNumber} onChange={setBillNumber} placeholder="Enter bill number" />
+              </Field>
+            ) : null}
+          </>
+        ) : null}
         {error ? <p className="text-[11px] text-ember-400">{error}</p> : null}
       </div>
     </Modal>

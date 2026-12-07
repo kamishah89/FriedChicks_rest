@@ -76,8 +76,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         </div>
         {navItems}
         <div className="mt-auto rounded-xl border border-coal-800 bg-coal-850/60 p-3">
-          <p className="text-[10px] uppercase tracking-[0.16em] text-bone-600">Fast-Food &amp; Family Restaurant</p>
-          <p className="mt-1 text-xs text-bone-400">Live ledger</p>
+          <p className="place-items-center bg-gradient-to-br mt-1 text-xs text-bone-400">DEVELPED BY :</p>
+          <p className="place-items-center bg-gradient-to-br mt-1 text-xl text-bone-400 text-fried-300 ">Kami-Shah</p>
         </div>
       </aside>
 

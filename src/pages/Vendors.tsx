@@ -400,6 +400,8 @@ function TxModal({
   const [date, setDate] = useState(todayDate());
   const [amount, setAmount] = useState(0);
   const [description, setDescription] = useState('');
+  const [paidAsBill, setPaidAsBill] = useState(false);
+  const [billNumber, setBillNumber] = useState('');
   const [err, setErr] = useState('');
   const [busy, setBusy] = useState(false);
 
@@ -408,6 +410,8 @@ function TxModal({
       setDate(todayDate());
       setAmount(0);
       setDescription(kind === 'purchase' ? 'Purchasing' : 'paid');
+      setPaidAsBill(false);
+      setBillNumber('');
       setErr('');
     }
   }, [open, kind]);
@@ -418,6 +422,10 @@ function TxModal({
       setErr('Enter an amount greater than zero');
       return;
     }
+    if (kind === 'payment' && paidAsBill && !billNumber.trim()) {
+      setErr('Bill number is required');
+      return;
+    }
     setBusy(true);
     try {
       await api.post('/api/vendor-transactions', {
@@ -426,6 +434,8 @@ function TxModal({
         description,
         debit: kind === 'payment' ? amount : 0,
         credit: kind === 'purchase' ? amount : 0,
+        is_bill: kind === 'payment' && paidAsBill,
+        bill_number: kind === 'payment' && paidAsBill ? billNumber.trim() : null,
       });
       onSaved();
     } catch (e: any) {
@@ -462,6 +472,24 @@ function TxModal({
         <Field label="Description">
           <TextInput value={description} onChange={setDescription} />
         </Field>
+        {kind === 'payment' ? (
+          <>
+            <label className="flex items-center gap-2 text-xs text-bone-400">
+              <input
+                type="checkbox"
+                checked={paidAsBill}
+                onChange={(e) => setPaidAsBill(e.target.checked)}
+                className="h-4 w-4 accent-[var(--color-fried-500)]"
+              />
+              Paid as bill
+            </label>
+            {paidAsBill ? (
+              <Field label="Bill number">
+                <TextInput value={billNumber} onChange={setBillNumber} placeholder="Enter bill number" />
+              </Field>
+            ) : null}
+          </>
+        ) : null}
         {err ? <p className="text-[11px] text-ember-400">{err}</p> : null}
       </div>
     </Modal>
