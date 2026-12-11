@@ -20,6 +20,8 @@ export type MonthRow = {
   month: string;
   label: string;
   status: 'open' | 'closed';
+  created_by?: string | null;
+  updated_by?: string | null;
   opening_cash: number;
   closing_cash: number;
   closed_at: string | null;

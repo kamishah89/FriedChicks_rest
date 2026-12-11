@@ -77,10 +77,13 @@ If your database is already set up, run the updated `supabase/schema.sql` again 
 `staff_salary_history`; the statements are safe to rerun and do not clear your data.
 To enable bill numbers for vendor payments on an existing database, also run
 `supabase/migrations/20261206_vendor_transaction_bills.sql` in the SQL Editor.
+For sign-in, user roles, attribution fields and the activity log, run
+`supabase/migrations/20261210_user_access_audit.sql` after creating the schema.
+If you already applied this migration, run it again to apply the service-role
+permissions required by `npm run create-admin`; it is safe to rerun.
 
-   > The tables are created **without Row Level Security** on purpose: the browser never
-   > talks to Supabase directly, every read/write goes through the `/api` functions using
-   > the service-role key.
+   > The migration enables Row Level Security and removes direct browser access. The API
+   > verifies each signed-in user and uses the server-only service-role key for data access.
 
 ## 4. Configure the environment file
 
@@ -102,7 +105,36 @@ VITE_SUPABASE_ANON_KEY=eyJhbGciOi...
 > (Vite only exposes `VITE_*` variables). Never commit it — `.env` is already in
 > `.gitignore`.
 
-## 5. Load the workbook data into the database
+## 5. Create the initial administrator
+
+After applying the user access/audit migration, create the first administrator once.
+In Supabase Authentication settings, turn off public sign-ups; accounts are provisioned
+only by the administrator.
+Add `INITIAL_ADMIN_USERNAME` and `INITIAL_ADMIN_PASSWORD` to `.env` (use a unique
+username and a password of at least 8 characters; a longer unique password is
+recommended), then run:
+
+```powershell
+npm run create-admin
+```
+
+Alternatively, set those two variables in PowerShell; shell variables take
+precedence over `.env`. The script reads the Supabase URL and service-role key from
+`.env`. The initial administrator can sign in with that username and password. Admins can add standard
+users from **Manage users**; each new user must change the temporary password on
+their first sign-in. Users can change it later from **Change password**. Usernames
+are the sign-in names; no email is collected, so
+there is no email-based password recovery. Standard users can view, add and edit
+records; only admins can delete records or manage users. **Activity history**
+records who created, edited or deleted records, and record screens show the latest
+editor.
+
+If the initial administrator exists but its password is unknown, update
+`INITIAL_ADMIN_PASSWORD` in `.env` to a new password of at least 8 characters,
+then run `npm run reset-admin-password`. This updates the existing admin’s
+Supabase Auth password; it does not create another account.
+
+## 6. Load the workbook data into the database
 
 The full November 2026 dataset from the source workbook is already extracted to
 `data/seed.json`. Seed it with:
@@ -145,7 +177,7 @@ KPIs
   payables 1503805.18          ← vendor book
 ```
 
-## 6. Run the app
+## 7. Run the app
 
 ```bash
 npm run dev
@@ -169,7 +201,7 @@ vercel link            # connect this folder to your Vercel project (one-off)
 vercel dev             # serves the app + the api/ functions exactly as in production
 ```
 
-## 7. Everyday commands
+## 8. Everyday commands
 
 | Command | What it does |
 | --- | --- |
@@ -181,7 +213,7 @@ vercel dev             # serves the app + the api/ functions exactly as in produ
 | `npm run verify` | Print the recalculated dashboard to compare with the workbook |
 | `npm run extract` | Re-read the source `.xlsx` into `data/seed.json` (needs Python + `openpyxl`) |
 
-## 8. Troubleshooting
+## 9. Troubleshooting
 
 | Symptom | Fix |
 | --- | --- |
@@ -200,6 +232,10 @@ vercel dev             # serves the app + the api/ functions exactly as in produ
 .
 ├── api/                    Vercel serverless functions (the backend)
 │   ├── db-client.js        Supabase client (service role) + auto-recovery
+│   ├── auth-me.js          Authenticated user profile
+│   ├── auth-password.js    Password change
+│   ├── users.js            Administrator-only user provisioning
+│   ├── activity.js         Authenticated activity history
 │   ├── dashboard.js        DASHBOARD sheet — KPIs, channels, working capital
 │   ├── daily-closing.js    DAILY CLOSING DATA sheet
 │   ├── note-counts.js      NOTE COUNT sheet
@@ -211,13 +247,15 @@ vercel dev             # serves the app + the api/ functions exactly as in produ
 │   ├── statements.js       Customer / Vendor statements
 │   └── months.js           closing periods: list / open / close / reopen
 ├── lib/server/calc.js      the calculation engine (all workbook formulas)
+├── lib/server/request-auth.js  API authentication and role checks
 ├── src/
 │   ├── components/         Layout, MonthSwitcher, charts, UI kit
-│   ├── contexts/           MonthContext (active closing period)
-│   ├── pages/              Dashboard, DailyClosing, Staff, Customers, Vendors, statements
+│   ├── contexts/           Authentication and MonthContext
+│   ├── pages/              Business pages, user management and activity history
 │   └── lib/                api client + formatting helpers
-├── scripts/                extract.py (xlsx → seed.json), seed.mjs, verify.mjs
+├── scripts/                create-admin.mjs, extract.py, seed.mjs, verify.mjs
 ├── supabase/schema.sql     CREATE TABLE statements for a fresh project
+├── supabase/migrations/    Database upgrades, including access controls and audit log
 ├── data/seed.json          the full workbook dataset
 ├── vite.config.ts          Vite config + local /api dev middleware
 └── .env                    your Supabase keys (git-ignored)
@@ -270,8 +308,8 @@ Vendor balance       = opening + SUMIFS(payments) − SUMIFS(purchases)
 ## Stack
 
 * Vite + React 19 + TypeScript + Tailwind CSS v4
-* Vercel serverless functions in `api/` (Supabase JS client, service role)
-* Supabase Postgres — the nine tables listed in `supabase/schema.sql`
+* Vercel serverless functions in `api/` (authenticated, server-only service role)
+* Supabase Postgres — business tables plus user accounts and an activity audit log
 
 ## Deploying to Vercel
 

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { UsersRound, UserPlus, Trash2, Pencil, Save, RefreshCw, RotateCcw, Lock } from 'lucide-react';
 import { api } from '../lib/api';
+import { useAuth } from '../contexts/useAuth';
 import { PKR, num, fmtDateShort, weekday } from '../lib/format';
 import { useMonths } from '../contexts/MonthContext';
 import {
@@ -18,7 +19,16 @@ import {
 
 const CYCLE = ['P', 'H', 'A'];
 
+type AttendanceRow = {
+  staff_id: number;
+  work_date: string;
+  status: string;
+  created_by: string | null;
+  updated_by: string | null;
+};
+
 export default function Staff() {
+  const { user } = useAuth();
   const [data, setData] = useState<any>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
@@ -53,8 +63,8 @@ export default function Staff() {
   }, [load]);
 
   const statusMap = useMemo(() => {
-    const m = new Map<string, string>();
-    (data?.matrix || []).forEach((a: any) => m.set(`${a.staff_id}|${a.work_date}`, a.status));
+    const m = new Map<string, AttendanceRow>();
+    (data?.matrix || []).forEach((a: AttendanceRow) => m.set(`${a.staff_id}|${a.work_date}`, a));
     return m;
   }, [data]);
 
@@ -185,7 +195,9 @@ export default function Staff() {
                 <tr key={s.id} className="border-b border-coal-850/70 hover:bg-coal-850/40">
                   <td className="sticky left-0 z-10 bg-coal-900 px-3 py-1.5">
                     <p className="text-xs font-medium text-bone-100">{s.name}</p>
-                    <p className="text-[10px] text-bone-600">{s.role || 'Staff'}</p>
+                    <p className="text-[10px] text-bone-600">
+                      {s.role || 'Staff'} · changed by {s.updated_by || s.created_by || '—'}
+                    </p>
                   </td>
                   <td className="px-2 py-1.5">
                     <div className="flex items-center justify-end gap-1">
@@ -211,7 +223,8 @@ export default function Staff() {
                   </td>
                   <td className="num px-2 py-1.5 text-right text-fried-400">{num(s.payroll)}</td>
                   {days.map((d) => {
-                    const st = statusMap.get(`${s.id}|${d}`) || '';
+                    const attendance = statusMap.get(`${s.id}|${d}`);
+                    const st = attendance?.status || '';
                     const key = `${s.id}|${d}`;
                     const present = st.toUpperCase() === 'P' || st.toUpperCase() === 'PRESENT';
                     const half = ['H', 'HD', 'HALF', 'HALF DAY'].includes(st.toUpperCase());
@@ -220,7 +233,7 @@ export default function Staff() {
                         <button
                           disabled={busyCell === key || isClosed}
                           onClick={() => cycle(s.id, d, st)}
-                          title={`${s.name} — ${fmtDateShort(d)} (${st || 'not marked'})`}
+                          title={`${s.name} — ${fmtDateShort(d)} (${st || 'not marked'}); changed by ${attendance?.updated_by || attendance?.created_by || '—'}`}
                           className={`mx-auto grid h-6 w-6 place-items-center rounded-md border text-[9px] font-bold transition ${
                             present
                               ? 'border-jade-500/40 bg-jade-500/15 text-jade-400'
@@ -251,13 +264,15 @@ export default function Staff() {
                       >
                         <Pencil size={12} />
                       </button>
-                      <button
-                        onClick={() => remove(s.id)}
-                        className="inline-flex items-center gap-1 rounded-lg border border-coal-750 px-2 py-1 text-[10px] font-medium text-bone-500 transition hover:border-ember-500/60 hover:bg-ember-500/10 hover:text-ember-400"
-                        title="Delete this employee and their attendance records"
-                      >
-                        <Trash2 size={11} /> Delete
-                      </button>
+                      {user?.role === 'admin' ? (
+                        <button
+                          onClick={() => remove(s.id)}
+                          className="inline-flex items-center gap-1 rounded-lg border border-coal-750 px-2 py-1 text-[10px] font-medium text-bone-500 transition hover:border-ember-500/60 hover:bg-ember-500/10 hover:text-ember-400"
+                          title="Delete this employee and their attendance records"
+                        >
+                          <Trash2 size={11} /> Delete
+                        </button>
+                      ) : null}
                     </div>
                   </td>
                 </tr>

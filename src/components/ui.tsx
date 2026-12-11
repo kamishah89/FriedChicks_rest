@@ -158,6 +158,7 @@ export function TextInput({
   placeholder,
   type = 'text',
   disabled,
+  autoComplete,
   className = '',
 }: {
   value: string;
@@ -165,6 +166,7 @@ export function TextInput({
   placeholder?: string;
   type?: string;
   disabled?: boolean;
+  autoComplete?: string;
   className?: string;
 }) {
   return (
@@ -173,6 +175,7 @@ export function TextInput({
       value={value}
       placeholder={placeholder}
       disabled={disabled}
+      autoComplete={autoComplete}
       onChange={(e) => onChange(e.target.value)}
       className={`${inputClass} disabled:cursor-not-allowed disabled:opacity-50 ${className}`}
     />

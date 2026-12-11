@@ -1,5 +1,5 @@
-import supabase from './db-client.js';
 import { monthOf, monthClosed } from '../lib/server/calc.js';
+import { authorizeRequest } from '../lib/server/request-auth.js';
 
 export default async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -8,6 +8,10 @@ export default async function handler(req, res) {
   if (req.method === 'OPTIONS') return res.status(204).end();
 
   try {
+    const context = await authorizeRequest(req, res, req.method === 'DELETE' ? 'admin' : undefined);
+    if (!context) return;
+    const { supabase } = context;
+
     if (req.method === 'GET') {
       let q = supabase.from('customer_transactions').select('*').order('tx_date', { ascending: false }).order('id');
       if (req.query.party) q = q.ilike('party', `%${req.query.party}%`);

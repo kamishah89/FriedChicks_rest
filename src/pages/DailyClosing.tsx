@@ -299,6 +299,7 @@ export default function DailyClosing() {
                     <th className="px-3 py-2 text-right font-medium">Extra</th>
                     <th className="px-3 py-2 text-right font-medium">Received</th>
                     <th className="px-3 py-2 text-right font-medium">Payment</th>
+                    <th className="px-3 py-2 font-medium">Last changed by</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -334,6 +335,7 @@ export default function DailyClosing() {
                       </td>
                       <td className="num px-3 py-2 text-right text-bone-400">{num(r.received_customer)}</td>
                       <td className="num px-3 py-2 text-right text-bone-400">{num(r.payment)}</td>
+                      <td className="px-3 py-2 text-bone-400">{r.updated_by || r.created_by || '—'}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -357,6 +359,7 @@ export default function DailyClosing() {
                     </td>
                     <td className="num px-3 py-2.5 text-right">{num(totals.received_customer)}</td>
                     <td className="num px-3 py-2.5 text-right">{num(totals.payment)}</td>
+                    <td />
                   </tr>
                 </tfoot>
               </table>
@@ -369,7 +372,7 @@ export default function DailyClosing() {
           <Card>
             <CardHeader
               title="Note Count"
-              subtitle={`Physical cash denominations · ${fmtDate(selected)}`}
+              subtitle={`Physical cash denominations · ${fmtDate(selected)} · changed by ${noteRow?.updated_by || noteRow?.created_by || '—'}`}
               icon={<Coins size={15} />}
             />
             {isClosed ? (

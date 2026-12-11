@@ -2,12 +2,14 @@ import { useCallback, useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { Printer, ArrowLeft, Drumstick, Store, Pencil, Trash2, Plus } from 'lucide-react';
 import { api } from '../lib/api';
+import { useAuth } from '../contexts/useAuth';
 import { PKR, num, fmtDate } from '../lib/format';
 import { Button, Spinner, ErrorBanner } from '../components/ui';
 import { TransactionEditor, type LedgerTransaction } from '../components/TransactionEditor';
 import { NewPartyTransaction } from '../components/NewPartyTransaction';
 
 export default function VendorStatement() {
+  const { user } = useAuth();
   const { name = '' } = useParams();
   const [data, setData] = useState<any>(null);
   const [loading, setLoading] = useState(true);
@@ -147,13 +149,14 @@ export default function VendorStatement() {
                 <th className="px-3 py-2.5 text-right font-medium">Debit (+)</th>
                 <th className="px-3 py-2.5 text-right font-medium">Credit (−)</th>
                 <th className="px-3 py-2.5 text-right font-medium">Running balance</th>
+                <th className="px-3 py-2.5 font-medium">Last changed by</th>
                 <th className="no-print px-3 py-2.5 text-right font-medium">Actions</th>
               </tr>
             </thead>
             <tbody>
               {data.lines.length === 0 ? (
                 <tr>
-                  <td colSpan={6} className="py-8 text-center text-bone-500">
+                  <td colSpan={7} className="py-8 text-center text-bone-500">
                     No transactions recorded for this vendor.
                   </td>
                 </tr>
@@ -176,6 +179,7 @@ export default function VendorStatement() {
                     <td className="num px-3 py-2.5 text-right font-medium text-bone-100">
                       {num(l.running_balance)}
                     </td>
+                    <td className="px-3 py-2.5 text-bone-400">{l.updated_by || l.created_by || '—'}</td>
                     <td className="no-print px-3 py-2.5">
                       <div className="flex items-center justify-end gap-1">
                         <button
@@ -186,14 +190,16 @@ export default function VendorStatement() {
                         >
                           <Pencil size={13} />
                         </button>
-                        <button
-                          onClick={() => removeTransaction(l)}
-                          title="Delete transaction"
-                          aria-label="Delete transaction"
-                          className="rounded-lg border border-coal-750 p-1.5 text-bone-400 transition hover:border-ember-500/50 hover:text-ember-400"
-                        >
-                          <Trash2 size={13} />
-                        </button>
+                        {user?.role === 'admin' ? (
+                          <button
+                            onClick={() => removeTransaction(l)}
+                            title="Delete transaction"
+                            aria-label="Delete transaction"
+                            className="rounded-lg border border-coal-750 p-1.5 text-bone-400 transition hover:border-ember-500/50 hover:text-ember-400"
+                          >
+                            <Trash2 size={13} />
+                          </button>
+                        ) : null}
                       </div>
                     </td>
                   </tr>
@@ -208,6 +214,7 @@ export default function VendorStatement() {
                 <td className="num px-3 py-3 text-right text-jade-400">{num(t.debit)}</td>
                 <td className="num px-3 py-3 text-right text-bone-100">{num(t.credit)}</td>
                 <td className="num px-3 py-3 text-right font-semibold text-fried-400">{num(t.balance)}</td>
+                <td />
                 <td className="no-print" />
               </tr>
             </tfoot>

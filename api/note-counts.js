@@ -1,5 +1,5 @@
-import supabase from './db-client.js';
 import { NOTE_DENOMS, noteTotal, monthOf, monthClosed } from '../lib/server/calc.js';
+import { authorizeRequest } from '../lib/server/request-auth.js';
 
 export default async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -8,6 +8,10 @@ export default async function handler(req, res) {
   if (req.method === 'OPTIONS') return res.status(204).end();
 
   try {
+    const context = await authorizeRequest(req, res, req.method === 'DELETE' ? 'admin' : undefined);
+    if (!context) return;
+    const { supabase } = context;
+
     if (req.method === 'GET') {
       let q = supabase.from('note_counts').select('*').order('date');
       if (req.query.date) q = q.eq('date', req.query.date);

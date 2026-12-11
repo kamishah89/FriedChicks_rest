@@ -12,6 +12,7 @@ import {
   Search,
 } from 'lucide-react';
 import { api } from '../lib/api';
+import { useAuth } from '../contexts/useAuth';
 import { PKR, num, fmtDateShort, todayDate } from '../lib/format';
 import {
   Card,
@@ -28,6 +29,7 @@ import {
 } from '../components/ui';
 
 export default function Customers() {
+  const { user } = useAuth();
   const [data, setData] = useState<any>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
@@ -152,7 +154,7 @@ export default function Customers() {
               icon={<UserRound size={26} />}
             />
           ) : (
-            <table className="w-full min-w-[1000px] text-left text-xs">
+            <table className="w-full min-w-[1100px] text-left text-xs">
               <thead>
                 <tr className="border-y border-coal-800 bg-coal-850/40 text-[9px] uppercase tracking-[0.1em] text-bone-600">
                   <th className="px-4 py-2.5 font-medium">ID</th>
@@ -162,6 +164,7 @@ export default function Customers() {
                   <th className="px-3 py-2.5 text-right font-medium">Credit (paid)</th>
                   <th className="px-3 py-2.5 text-right font-medium">Balance</th>
                   <th className="px-3 py-2.5 font-medium">Last activity</th>
+                  <th className="px-3 py-2.5 font-medium">Last changed by</th>
                   <th className="px-3 py-2.5 text-right font-medium">Actions</th>
                 </tr>
               </thead>
@@ -190,6 +193,7 @@ export default function Customers() {
                       {num(c.balance)}
                     </td>
                     <td className="px-3 py-2.5 text-bone-500">{fmtDateShort(c.last_activity)}</td>
+                    <td className="px-3 py-2.5 text-bone-400">{c.updated_by || c.created_by || '—'}</td>
                     <td className="px-3 py-2.5">
                       <div className="flex items-center justify-end gap-1">
                         <button
@@ -220,13 +224,15 @@ export default function Customers() {
                         >
                           <Pencil size={13} />
                         </button>
-                        <button
-                          onClick={() => remove(c)}
-                          title="Delete"
-                          className="rounded-lg border border-coal-750 p-1.5 text-bone-400 transition hover:border-ember-500/50 hover:text-ember-400"
-                        >
-                          <Trash2 size={13} />
-                        </button>
+                        {user?.role === 'admin' ? (
+                          <button
+                            onClick={() => remove(c)}
+                            title="Delete"
+                            className="rounded-lg border border-coal-750 p-1.5 text-bone-400 transition hover:border-ember-500/50 hover:text-ember-400"
+                          >
+                            <Trash2 size={13} />
+                          </button>
+                        ) : null}
                       </div>
                     </td>
                   </tr>

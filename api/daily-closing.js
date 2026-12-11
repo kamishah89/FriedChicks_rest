@@ -1,5 +1,5 @@
-import supabase from './db-client.js';
 import { loadAll, buildDailyRows, dailyTotals, monthOf, monthClosed } from '../lib/server/calc.js';
+import { authorizeRequest } from '../lib/server/request-auth.js';
 
 const FIELDS = [
   'date', 'computer_sale', 'float_cash', 'jazz_cash', 'easy_paisa', 'bank', 'card_swipe',
@@ -29,6 +29,10 @@ export default async function handler(req, res) {
   if (req.method === 'OPTIONS') return res.status(204).end();
 
   try {
+    const context = await authorizeRequest(req, res, req.method === 'DELETE' ? 'admin' : undefined);
+    if (!context) return;
+    const { supabase } = context;
+
     const data = await loadAll(supabase);
     const rows = buildDailyRows(data);
 

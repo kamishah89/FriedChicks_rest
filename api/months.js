@@ -1,4 +1,3 @@
-import supabase from './db-client.js';
 import {
   loadAll,
   buildDailyRows,
@@ -10,6 +9,7 @@ import {
   nextMonth,
   n,
 } from '../lib/server/calc.js';
+import { authorizeRequest } from '../lib/server/request-auth.js';
 
 const DEFAULT_FLOAT = 30000;
 const MONTH_RE = /^\d{4}-\d{2}$/;
@@ -26,7 +26,7 @@ function cors(res) {
  *  - seeds a closing row + note-count row for every day of the month
  *  - carries the previous month's closing cash and daily float forward
  */
-async function openMonth(month) {
+async function openMonth(month, supabase) {
   const { data: existing } = await supabase
     .from('months')
     .select('*')
@@ -128,6 +128,10 @@ export default async function handler(req, res) {
   if (req.method === 'OPTIONS') return res.status(204).end();
 
   try {
+    const context = await authorizeRequest(req, res);
+    if (!context) return;
+    const { supabase } = context;
+
     if (req.method === 'GET') {
       const data = await loadAll(supabase);
       const rows = buildDailyRows(data);
@@ -168,7 +172,7 @@ export default async function handler(req, res) {
       if (!month || !MONTH_RE.test(month)) {
         return res.status(400).json({ error: 'A valid month (YYYY-MM) is required' });
       }
-      const created = await openMonth(month);
+      const created = await openMonth(month, supabase);
       return res.status(201).json(created);
     }
 
@@ -233,7 +237,7 @@ export default async function handler(req, res) {
 
       let opened = null;
       if (open_next) {
-        opened = await openMonth(nextMonth(month));
+        opened = await openMonth(nextMonth(month), supabase);
       }
 
       return res.status(200).json({ month: closed, opened, snapshot });

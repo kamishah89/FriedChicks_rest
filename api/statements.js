@@ -1,5 +1,5 @@
-import supabase from './db-client.js';
 import { loadAll, customerStatement, vendorStatement } from '../lib/server/calc.js';
+import { authorizeRequest } from '../lib/server/request-auth.js';
 
 export default async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -8,6 +8,10 @@ export default async function handler(req, res) {
   if (req.method === 'OPTIONS') return res.status(204).end();
 
   try {
+    const context = await authorizeRequest(req, res);
+    if (!context) return;
+    const { supabase } = context;
+
     if (req.method !== 'GET') return res.status(405).json({ error: 'Method not allowed' });
     const type = req.query.type === 'vendor' ? 'vendor' : 'customer';
     const name = req.query.name;

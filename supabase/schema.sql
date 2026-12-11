@@ -5,12 +5,11 @@
 --  How to apply
 --    1. Open your project  →  SQL Editor  →  New query
 --    2. Paste this file and press Run
---    3. Then seed the data:  npm run seed   (see README)
+--    3. Apply the user access/audit migration in supabase/migrations
+--    4. Then seed the data:  npm run seed   (see README)
 --
---  The tables are intentionally left without Row Level Security so the
---  local seed script (and the service-role API routes) can write to them.
---  The browser never talks to Supabase directly — every read/write goes
---  through the serverless functions in /api.
+--  The user access/audit migration enables RLS and revokes direct browser
+--  access. Authenticated API routes use the server-only service-role key.
 -- =====================================================================
 
 -- ---------------------------------------------------------------------

@@ -1,5 +1,5 @@
-import supabase from './db-client.js';
 import { loadAll, attendanceFactor, monthDays, monthOf, monthClosed, salaryForMonth } from '../lib/server/calc.js';
+import { authorizeRequest } from '../lib/server/request-auth.js';
 
 export default async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -8,6 +8,10 @@ export default async function handler(req, res) {
   if (req.method === 'OPTIONS') return res.status(204).end();
 
   try {
+    const context = await authorizeRequest(req, res, req.method === 'DELETE' ? 'admin' : undefined);
+    if (!context) return;
+    const { supabase } = context;
+
     if (req.method === 'GET') {
       const data = await loadAll(supabase);
       const month = req.query.month && req.query.month !== 'all' ? req.query.month : null;
@@ -53,6 +57,8 @@ export default async function handler(req, res) {
           staff_id: a.staff_id,
           work_date: a.work_date,
           status: a.status,
+          created_by: a.created_by,
+          updated_by: a.updated_by,
         })),
         daily_totals: dailyTotals,
         month_payroll: dailyTotals.reduce((s, d) => s + d.amount, 0),

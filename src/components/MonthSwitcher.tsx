@@ -164,6 +164,9 @@ export default function MonthSwitcher() {
                       <span className="block text-[10px] text-bone-600">
                         {m.stats.recorded_days}/{m.stats.days} days · {PKR(m.stats.sales)}
                       </span>
+                      <span className="block text-[10px] text-bone-600">
+                        changed by {m.updated_by || m.created_by || '—'}
+                      </span>
                     </span>
                     {m.month === active ? <Check size={14} className="text-fried-400" /> : null}
                   </button>

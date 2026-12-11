@@ -1,5 +1,5 @@
-import supabase from './db-client.js';
 import { loadAll, vendorLedger } from '../lib/server/calc.js';
+import { authorizeRequest } from '../lib/server/request-auth.js';
 
 export default async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -8,6 +8,10 @@ export default async function handler(req, res) {
   if (req.method === 'OPTIONS') return res.status(204).end();
 
   try {
+    const context = await authorizeRequest(req, res, req.method === 'DELETE' ? 'admin' : undefined);
+    if (!context) return;
+    const { supabase } = context;
+
     if (req.method === 'GET') {
       const data = await loadAll(supabase);
       const ledger = vendorLedger(data);
