@@ -9,6 +9,7 @@ import tailwindcss from '@tailwindcss/vite'
  * the same functions natively.
  */
 function localApiServer() {
+  const routedEndpoints = new Set(['activity', 'auth-me', 'auth-password', 'users'])
   return {
     name: 'fried-chicks-local-api',
     apply: 'serve' as const,
@@ -21,7 +22,8 @@ function localApiServer() {
         if (!/^[A-Za-z0-9_-]+$/.test(name)) return next()
 
         try {
-          const mod = await server.ssrLoadModule(`/api/${name}.js`)
+          const modulePath = routedEndpoints.has(name) ? '/api/[...path].js' : `/api/${name}.js`
+          const mod = await server.ssrLoadModule(modulePath)
           const handler = mod.default
           if (typeof handler !== 'function') throw new Error(`No handler exported by api/${name}.js`)
 
@@ -50,7 +52,7 @@ function localApiServer() {
             return res
           }
 
-          await handler({ method: req.method, query, body, headers: req.headers }, res)
+          await handler({ method: req.method, url, query, body, headers: req.headers }, res)
         } catch (err) {
           console.error('[local-api]', err)
           if (!res.headersSent) {
